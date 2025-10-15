@@ -1,32 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+(postgres_connector_12345.py is a source file, so no .gitignore rules needed)
 
-# Dependencies
-target/
-Cargo.lock
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Rust-specific
-**/target/
-Cargo.lock
 ```
