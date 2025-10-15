@@ -1,1 +1,26 @@
-Nothing should be ignored since only a Swift source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Perl-specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+```
