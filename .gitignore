@@ -1,1 +1,6 @@
-(summary_stats_script.r)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+```
