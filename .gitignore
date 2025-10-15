@@ -1,19 +1,46 @@
 ```
-# VBA specific ignores
-*.frx
-*.vbw
-*.cache
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
-# Office files
-*.tmp
+# Dependencies
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs and temp files
 *.log
-Thumbs.db
-
-# Editor/IDE files
-.vscode/
+*.tmp
 *.swp
 *.swo
+*.bak
+*.orig
+*.rej
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+.env~*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
