@@ -1,33 +1,18 @@
 ```
-# PHP-specific ignores
-*.php~
-*.php.bak
-*.php.swp
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-vendor/
-node_modules/
-bower_components/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -35,17 +20,18 @@ bower_components/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
+# Build artifacts
 dist/
 build/
-target/
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
 ```
