@@ -1,1 +1,19 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a VBA source file (.vba) which is source code and should not be ignored.
+```
+# VBA specific ignores
+*.frx
+*.vbw
+*.cache
+
+# Office files
+*.tmp
+*.log
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+```
