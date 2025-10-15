@@ -1,25 +1,4 @@
 ```
-# Ruby specific
-*.rb~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-vendor/bundle/
-.bundle/
-
-# System files
-.DS_Store
-Thumbs.db
+# Script backup files
+*.sh
 ```
