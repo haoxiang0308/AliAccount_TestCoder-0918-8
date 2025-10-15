@@ -1,23 +1,25 @@
 ```
 # Compiled and build artifacts
-*.fsx
-*.fsscript
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.opt
+*.css
+*.js
+*.min.css
+*.min.js
+*.bundle.js
+dist/
+build/
+out/
+target/
 
 # Dependencies
-.paket/
-packages/
-bin/
-obj/
+node_modules/
+vendor/
+lib/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+*.temp
+*.cache
 
 # Environment
 .env
@@ -27,8 +29,8 @@ obj/
 # Editors
 .vscode/
 .idea/
-*.userprefs
-*.user
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
