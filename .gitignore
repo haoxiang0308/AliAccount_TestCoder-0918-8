@@ -9,18 +9,13 @@
 *.out
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -31,8 +26,7 @@ __pycache__/
 .vscode/
 .idea/
 
-# Build directories
-build/
-dist/
-target/
+# Rust-specific
+**/target/
+Cargo.lock
 ```
