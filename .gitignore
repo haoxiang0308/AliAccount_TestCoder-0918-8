@@ -1,45 +1,4 @@
 ```
-# Jenkins artifacts
-*.jpi
-*.hpi
-*.war
-**/target/
-
-# Logs
-*.log
-**/logs/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-**/node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-**/dist/
-**/build/
-target/
-.gradle/
-**/.gradle/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Compiled and build artifacts
+*.fs
 ```
