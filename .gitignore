@@ -1,32 +1,36 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
+*.fsx
+*.fsscript
+*.fsi
 *.dll
-*.so
-*.a
-*.out
+*.exe
+*.pdb
+*.opt
 
 # Dependencies
-target/
-Cargo.lock
+.paket/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Rust-specific
-**/target/
-Cargo.lock
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
