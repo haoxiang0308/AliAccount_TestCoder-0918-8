@@ -1,45 +1,8 @@
 ```
-# Jenkins artifacts
-*.jpi
-*.hpi
-*.war
-**/target/
+# Kubernetes/Docker deployment files
+*.yaml
+*.yml
 
-# Logs
-*.log
-**/logs/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-**/node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-**/dist/
-**/build/
-target/
-.gradle/
-**/.gradle/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# If this is a Kubernetes deployment, you might want to ignore other deployment artifacts
+*.json
 ```
