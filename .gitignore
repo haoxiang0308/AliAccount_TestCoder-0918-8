@@ -4,10 +4,11 @@
 __pycache__/
 *.o
 *.obj
-*.exe
+*.class
 *.dll
 *.so
 *.a
+*.exe
 *.out
 
 # Dependencies
@@ -22,39 +23,33 @@ venv/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution / packaging
+# Build directories
 dist/
 build/
-*.tar.gz
-*.zip
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Gradle
+target/
 .gradle/
 
-# Target
-target/
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
+*.zip
 *.gz
 *.tar
 *.tgz
@@ -62,11 +57,6 @@ target/
 *.xz
 *.7z
 *.rar
-*.Z
-*.lz
-*.lzo
-*.tar.bz2
-*.tar.xz
 *.zst
 *.lz4
 *.lzh
@@ -74,4 +64,11 @@ target/
 *.arj
 *.rpm
 *.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
