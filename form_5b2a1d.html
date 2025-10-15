@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简单表单</title>
+</head>
+<body>
+    <h1>用户信息表单</h1>
+    <form id="userForm">
+        <label for="name">姓名:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">邮箱:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <input type="submit" value="提交">
+    </form>
+
+    <script>
+        document.getElementById('userForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // 阻止表单默认提交行为
+            alert('表单已提交！\n姓名: ' + document.getElementById('name').value + '\n邮箱: ' + document.getElementById('email').value);
+        });
+    </script>
+</body>
+</html>
