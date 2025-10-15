@@ -1,19 +1,32 @@
 ```
-# VBA specific ignores
-*.frx
-*.vbw
-*.cache
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Office files
-*.tmp
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
-Thumbs.db
-
-# Editor/IDE files
-.vscode/
+*.tmp
 *.swp
-*.swo
 
-# System files
-.DS_Store
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+dist/
+build/
+target/
 ```
