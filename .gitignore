@@ -1,33 +1,3 @@
-```
-# Generated TypeScript build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+(get_processes.ps1 is a PowerShell script file, which is a source code file, so nothing should be ignored)
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Dependency directories
-node_modules/
-dist/
-build/
-.nyc_output/
-```
+(empty — output nothing)
