@@ -1,53 +1,51 @@
 ```
-# CI/CD
-.github/
+# Deployment and config files
+*.yaml
+*.yml
 
-# Environment
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Environment variables
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs and temp files
-*.log
 *.tmp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Compiled files
-*.pyc
-*.class
-*.o
+# Build artifacts
+dist/
+build/
+target/
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.obj
-*.out
+*.class
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Compressed files
 *.zip
