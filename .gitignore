@@ -1,1 +1,35 @@
-(empty)
+```
+# Dart/Flutter build artifacts
+*.dart.js
+*.part.js
+*.map
+*.g.dart
+*.freezed.dart
+*.g.xml
+
+# Build outputs
+build/
+.dart_tool/
+.packages
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
