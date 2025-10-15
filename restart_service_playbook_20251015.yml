@@ -1,0 +1,17 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      ansible.builtin.systemd:
+        name: "{{ service_name | default('some-service') }}"
+        state: restarted
+      notify: Wait for service to be active
+
+  handlers:
+    - name: Wait for service to be active
+      ansible.builtin.wait_for:
+        path: /var/run/{{ service_name | default('some-service') }}.pid
+        state: present
+        timeout: 30
