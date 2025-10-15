@@ -1,1 +1,7 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'form_5b2a1d.html' is a source code file that should be tracked in version control.
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+
+# Compressed archive
+zig.tar.xz
+```
