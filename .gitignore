@@ -1,5 +1,43 @@
-(postgres_connector_12345.py is a source file, so no .gitignore rules needed)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-```python
+# Virtual environments
+venv/
+.venv/
+env/
 
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
 ```
