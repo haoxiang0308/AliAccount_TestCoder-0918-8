@@ -1,0 +1,20 @@
+```
+# Temporary shell scripts
+*.sh.swp
+*.sh~
+memory_usage_check_*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
