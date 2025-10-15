@@ -1,18 +1,11 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-*.o
-*.obj
+# Compiled files
+*.m
 
 # Dependencies
-Pods/
-Carthage/
-.build/
-DerivedData/
+julia-*/
+.zig-cache/
+zig-cache/
 
 # Logs and temp files
 *.log
@@ -22,14 +15,9 @@ DerivedData/
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# macOS
-.DS_Store
 ```
