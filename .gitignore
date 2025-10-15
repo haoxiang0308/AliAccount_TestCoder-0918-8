@@ -1,6 +1,5 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+(flask_app_5832.py is a source file, so no .gitignore rules needed)
+
+```python
+
 ```
