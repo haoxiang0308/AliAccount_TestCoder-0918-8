@@ -1,51 +1,45 @@
 ```
-# PHP-specific ignores
-*.php~
-*.php.bak
-*.php.swp
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-vendor/
-node_modules/
-bower_components/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
+**/logs/
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Dependencies
+node_modules/
+**/node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+**/dist/
+**/build/
+target/
+.gradle/
+**/.gradle/
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
 ```
