@@ -1,3 +1,18 @@
-(get_processes.ps1 is a PowerShell script file, which is a source code file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.pp
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
