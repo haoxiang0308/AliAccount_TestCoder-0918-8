@@ -1,3 +1,8 @@
 ```
-http-data-service-abc123.ts
+# R build artifacts
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
