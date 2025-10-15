@@ -1,33 +1,71 @@
 ```
-# Generated TypeScript build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+# Compiled files
+*.class
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
 
 # Logs
 *.log
 
-# Environment
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+!.env.example
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
 *.coverage
 
-# Dependency directories
-node_modules/
-dist/
-build/
-.nyc_output/
+# IDE specific
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.sqlite3
+*.db
+
+# Compressed files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.rar
+*.7z
 ```
