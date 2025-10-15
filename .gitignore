@@ -1,28 +1,46 @@
 ```
-# Compiled and build artifacts
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+
+# Compiled files
 *.o
-*.obj
-*.hi
-*.chi
-*.chs
+*.so
+*.dll
+*.dylib
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+renv/
+packrat/
+lib/
+libs/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.Rproj
+.Rproj.user/
+
+# Output files from plots
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+*.bmp
+*.gif
 ```
