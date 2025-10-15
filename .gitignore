@@ -1,34 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+(service-config.yaml is a config file, so it should not be ignored)
 
-# Dependencies
-target/
-Cargo.lock
+(service-config.yaml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Rust-specific
-**/target/
-Cargo.lock
-```
+(empty - no output)
