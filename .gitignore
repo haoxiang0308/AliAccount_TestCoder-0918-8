@@ -1,13 +1,7 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-
-# Dependencies
-lib/
-libs/
-target/
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
@@ -22,12 +16,25 @@ target/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.iws
-*.swp
-*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.old
 ```
