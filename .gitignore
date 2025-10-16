@@ -1,3 +1,39 @@
-(ansible_restart_64e97b9f88a133e2.yml is a source/config file, so no ignores needed)
+```
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-(empty — output nothing)
+# Build directories
+Build/
+Binaries/
+Intermediate/
+Saved/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Configuration
+*.ini
+*.cfg
+*.config
+```
