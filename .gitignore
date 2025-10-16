@@ -1,20 +1,14 @@
-```
-# Compiled and build artifacts
+```python
+# Compiled Python files
 *.pyc
 __pycache__/
-*.o
-*.obj
 
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -23,23 +17,23 @@ venv/
 .vscode/
 .idea/
 
-# Coverage
+# Coverage reports
 .coverage
 coverage/
 htmlcov/
 
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
+# Python virtual environments
+venv/
+.venv/
+env/
+.ENV/
 
-# Backup files
-*~
-*.bak
-*.swp
+# Build and distribution directories
+dist/
+build/
+*.egg-info/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Cache directories
+.pytest_cache/
+.mypy_cache/
 ```
