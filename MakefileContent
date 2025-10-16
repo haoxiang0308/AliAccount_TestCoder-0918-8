@@ -1,0 +1,62 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -O2
+
+# Directories
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+TESTDIR = test
+
+# Source files (adjust these based on your project)
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/main
+TEST_TARGET = $(BINDIR)/test
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Create directories if they don't exist
+$(OBJDIR):
+	mkdir -p $(OBJDIR)
+
+$(BINDIR):
+	mkdir -p $(BINDIR)
+
+# Compile source files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Link executable
+$(TARGET): $(OBJECTS) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $^ -o $@
+
+# Test target
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+# Assuming you have test files in the test directory
+TEST_SOURCES = $(wildcard $(TESTDIR)/*.cpp)
+TEST_OBJECTS = $(TEST_SOURCES:$(TESTDIR)/%.cpp=$(OBJDIR)/%_test.o)
+
+$(OBJDIR)/%_test.o: $(TESTDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+$(TEST_TARGET): $(OBJECTS) $(TEST_OBJECTS) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $^ -o $@
+
+# Clean target
+clean:
+	rm -rf $(OBJDIR)/*
+	rm -f $(TARGET)
+	rm -f $(TEST_TARGET)
+
+.PHONY: all build test clean

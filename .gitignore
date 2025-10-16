@@ -1,22 +1,12 @@
 ```
-# Jenkins artifacts
-*.jpi
-*.hpi
-*.war
-**/target/
+# Build artifacts
+Makefile_*
+
+# Temp files
+*.tmp
+*.swp
+*.swo
 
 # Logs
 *.log
-**/logs/
-
-# Temporary files
-*.tmp
-*.temp
-*~
-```
-
-Wait, let me reconsider. The only file added is `Jenkinsfile` which is a source/config file. There are no build artifacts, dependencies, or temporary files in the changes. According to rule 6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, the output should be empty.
-
-```
-
 ```
