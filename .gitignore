@@ -1,8 +1,7 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Test files
-test-*.yml
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
 ```
