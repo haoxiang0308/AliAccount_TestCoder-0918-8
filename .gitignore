@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) which are legitimate source code files that should be tracked in version control.
+```
+# Configuration and compose files
+*.yml
+*.yaml
+
+# Docker
+docker-compose*.yml
+*.env
+*.env.local
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies (if any detected)
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+```
