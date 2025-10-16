@@ -1,52 +1,23 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Compiled and build artifacts
+*.cr~
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.bcf
-*.run.xml
-*.ist
-*.xcp
-*.xdv
-*.nav
-*.snm
-*.vrb
-*.pdfsync
-*.bbl
-*.blg
-*.lol
-*.out
-*.synctex.gz
-*.synctex
-*.synctex(busy)
-*.fls
-*.fdb_latexmk
-*.xdv
-*.pdfsync
-*.bbl
-*.blg
-*.lol
-*.nav
-*.snm
-*.vrb
-*.ist
-*.xcp
-*.bcf
-*.run.xml
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup and swap files
+*~
+*.bak
+*.backup
 ```
