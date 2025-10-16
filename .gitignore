@@ -1,3 +1,22 @@
-Nothing should be ignored in this case, as the added file `user_schema.graphql` is a source code file that should be tracked in version control. The change list contains only a GraphQL schema file, which is a legitimate source file, and no build artifacts, dependencies, or temporary files that would warrant ignoring.
+```
+#Temp files
+*.tmp
+*.temp
+*.ini~
 
-Therefore, the .gitignore should remain empty.
+#Logs
+*.log
+
+#Editor/IDE files
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Environment files
+.env
+.env.local
+*.env.*
+```
