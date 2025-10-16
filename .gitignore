@@ -1,15 +1,13 @@
 ```
-# Zig build artifacts
-zig-cache/
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
 *.out
 
 # Dependencies
 node_modules/
-.venv/
 venv/
+.venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
