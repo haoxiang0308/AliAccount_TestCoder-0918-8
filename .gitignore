@@ -1,37 +1,24 @@
 ```
-# Compiled Ruby files
-*.rbx
-*.rbc
-*.so
-*.bundle
+# Compiled and build artifacts
+*.plc
+*.plx
+*.out
 
 # Dependencies
-vendor/bundle/
-.bundle/
+cpan/
+local/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-*.cov
-
-# Build artifacts
-build/
-dist/
-*.gem
-*.so
 ```
