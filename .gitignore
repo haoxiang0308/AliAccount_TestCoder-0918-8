@@ -1,39 +1,12 @@
-```python
-# Compiled Python files
-*.pyc
-__pycache__/
+```
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
 
-# Logs and temporary files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Build and distribution directories
-dist/
-build/
-*.egg-info/
-
-# Cache directories
-.pytest_cache/
-.mypy_cache/
+# Logs
+*.log
 ```
