@@ -1,1 +1,33 @@
-Nothing should be ignored since the added files are both Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# Dependencies
+lib_managed/
+project/target/
+*.lock
+
+# Editor/IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
