@@ -1,44 +1,41 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.out
+```ruby
+# Compiled and build artifacts
 *.o
+*.obj
 *.so
-*.dylib
-*.dll
-
-# Julia package manager
-.julia/
-*.toml.bak
-
-# Build artifacts
-build/
-dist/
-target/
+*.a
+*.bundle
 
 # Dependencies
-deps/
-test/
+vendor/bundle/
+.bundle/
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Backup files
+*~
+\#*\#
 ```
