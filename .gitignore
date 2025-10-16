@@ -1,13 +1,15 @@
 ```
-# Temporary shell scripts
-*.sh.swp
-*.sh~
-memory_usage_check_*.sh
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -17,4 +19,26 @@ memory_usage_check_*.sh
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
