@@ -1,29 +1,5 @@
-```lua
--- Lua build artifacts and temporary files
-*.luac
-.luac
-tmp/
-temp/
-build/
-dist/
-
--- Dependencies
-lua_modules/
-rockspec/
-.cache/
-
--- Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
--- Logs
-*.log
-
--- Environment
-.env
-.env.local
-*.env.*
+```
+# GraphQL schema files are source code - don't ignore them
+# kx6XmVJLrR.graphql
+# schema.graphql
 ```
