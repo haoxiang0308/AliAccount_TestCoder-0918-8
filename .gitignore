@@ -1,29 +1,51 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.plx~
-*.pl.bak
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Backup and temp files
-*~
-*.bak
-*.tmp
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+
+# Build directories
+dist/
+build/
+*.egg
+
+# System files
+.DS_Store
+Thumbs.db
 ```
