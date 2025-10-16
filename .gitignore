@@ -1,21 +1,55 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# Configuration files
-*.env
-*.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.egg-info/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -40,36 +74,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp file with specific pattern from changes
-tmp.*.toml
 ```
