@@ -1,5 +1,30 @@
-(random_check_56d64939.ml is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Logs
+*.log
 
-```ml
+# Perl
+*.pl~
+*.plx~
+*.pm~
+*.pod~
 
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
