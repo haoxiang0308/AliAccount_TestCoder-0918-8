@@ -1,5 +1,4 @@
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-(empty - no output)
+```
+# Compiled and build artifacts
+*.cr
+```
