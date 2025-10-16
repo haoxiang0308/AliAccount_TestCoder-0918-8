@@ -1,4 +1,12 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Temporary files
+*.tmp
+temp*/
+
+# Compiled files
+*.fs~
+*.fs.bak
+
+# Logs
+*.log
 ```
