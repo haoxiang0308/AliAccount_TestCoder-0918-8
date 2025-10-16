@@ -4,11 +4,10 @@
 __pycache__/
 *.o
 *.obj
-*.class
+*.exe
 *.dll
 *.so
-*.a
-*.exe
+*.class
 *.out
 
 # Dependencies
@@ -19,32 +18,32 @@ venv/
 .env.local
 .env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Build directories
 dist/
 build/
 target/
-.gradle/
+*.jar
+*.war
+*.zip
+*.tar.gz
 
-# Python specific
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
 .mypy_cache/
 .pytest_cache/
 
