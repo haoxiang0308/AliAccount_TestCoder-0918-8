@@ -1,3 +1,30 @@
-The file changes appear to contain Puppet configuration file entries and system/networking related files, but no clear build artifacts, dependency directories, or temporary files that need to be ignored. The added files seem to be related to Puppet manifests and system configuration, which are typically source files that should be tracked.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
-No .gitignore rules are needed for this change set.
+# Dependencies
+*.mod/
+*.smod/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
