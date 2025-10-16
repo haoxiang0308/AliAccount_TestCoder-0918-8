@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The only added file is `CounterComponent.vue`, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Build system
+Makefile.proj
+```
