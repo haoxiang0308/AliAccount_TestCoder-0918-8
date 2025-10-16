@@ -1,4 +1,11 @@
 ```
-*.tmp
-*.pl
+# Terraform
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Variables file specific
+variable.tf
 ```
