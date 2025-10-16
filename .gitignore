@@ -1,1 +1,41 @@
-Nothing should be ignored based on the provided file changes. The added file 'user-profile.component.ts' is a source code file that should be tracked in version control.
+```
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.out
+*.so
+*.dylib
+*.dll
+
+# Dependencies and build artifacts
+.julia/
+build/
+dist/
+lib/
+deps/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
