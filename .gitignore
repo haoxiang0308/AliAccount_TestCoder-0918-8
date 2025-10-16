@@ -1,69 +1,47 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+```r
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.Rproj
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
 
-# Logs and temp files
+# General ignores
+.DS_Store
+Thumbs.db
 *.log
 *.tmp
 *.swp
-*.swo
+*~
+```
 
-# Environment
-.env
-.env.local
-*.env.*
+Wait, I need to reconsider. The bar_chart.png is an image file that was added, but according to rule #8, I should not ignore image-type files. Let me revise:
 
-# Editors
-.vscode/
-.idea/
+```r
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.Rproj
 
-# System files
+# General ignores
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.log
+*.tmp
+*.swp
+*~
 ```
