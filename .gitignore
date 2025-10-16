@@ -1,49 +1,27 @@
 ```
-# Protocol buffer files
-*.proto
-
-# Compiled protobuf files (if generated)
-*.pb.go
-*.py
-*.java
-*.js
-*.ts
-*.cpp
-*.h
-
-# Build artifacts
-build/
-dist/
-target/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
+vendor/
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
