@@ -1,34 +1,12 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
+*.html
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.log
 
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
 ```
