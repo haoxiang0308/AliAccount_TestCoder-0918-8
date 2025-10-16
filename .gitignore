@@ -1,44 +1,28 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.out
+```r
+# R-specific build artifacts
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+
+# Compiled files
 *.o
 *.so
-*.dylib
 *.dll
 
-# Julia package manager
-.julia/
-*.toml.bak
-
-# Build artifacts
-build/
-dist/
-target/
-
 # Dependencies
-deps/
-test/
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+renv/
+packrat/
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.Rprofile
+.Renviron
+
+# Editors
+.Rproj
 ```
