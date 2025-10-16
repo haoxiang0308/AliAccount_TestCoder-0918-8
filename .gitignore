@@ -1,4 +1,10 @@
 ```
-# Compiled and build artifacts
-*.fs
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# R build artifacts
+*.RData
+*.Rhistory
+.Rproj.user/
 ```
