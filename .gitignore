@@ -1,18 +1,6 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-*.o
-*.obj
-
-# Dependencies
-Pods/
-Carthage/
-.build/
-DerivedData/
+# PowerShell session files
+*.ps1
 
 # Logs and temp files
 *.log
@@ -27,9 +15,4 @@ DerivedData/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# macOS
-.DS_Store
 ```
