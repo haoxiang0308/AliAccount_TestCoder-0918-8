@@ -1,75 +1,26 @@
-```fsharp
-# Build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.opt
-*.obj
+```
+# Compiled and build artifacts
 *.o
-*.a
-*.so
-*.dylib
-*.lib
-*.exp
-*.ilk
-*.iobj
-*.ipdb
-*.exe.config
-*.dll.config
-
-# F# specific
-*.cache
-*.builds
-*.userprefs
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# Output directories
-bin/
-obj/
-out/
-dist/
-build/
-target/
+*.obj
+*.mod
+*.smod
+*.exe
 
 # Dependencies
-packages/
-paket-files/
-.dependencies
-.paket/
-.nuget/
-nuget-packages/
+build/
+dist/
 
-# Editor/IDE
-.vs/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Test coverage
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Local configuration
-local.properties
 ```
