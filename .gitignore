@@ -1,5 +1,25 @@
-(random_check_56d64939.ml is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-```ml
+# Dependencies
+vendor/
+*.mod
+*.sum
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
 ```
