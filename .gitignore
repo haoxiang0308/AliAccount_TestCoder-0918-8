@@ -1,8 +1,35 @@
 ```
-# Kubernetes configuration files
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
+*.o
+*.obj
 
-# Keep the generated k8s service file
-!k8s-service-*.yaml
+# Dependencies
+Packages/
+.build/
+.derived/
+.xcodeproj/
+xcuserdata/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
