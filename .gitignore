@@ -1,10 +1,4 @@
 ```
-# VBA files
-*.vba
-
-# Backup and temporary VBA files
-*.bak
-*.tmp
-*.~*
-*~
+# Build system
+Makefile
 ```
