@@ -1,5 +1,9 @@
-(flask_app_5832.py is a source file, so no .gitignore rules needed)
+```
+# Output files
+*.txt
 
-```python
-
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
