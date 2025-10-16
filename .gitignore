@@ -2,19 +2,23 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
-*.o.d
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-build/
+.mypy_cache/
+.pytest_cache/
 dist/
-*.egg
+build/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -30,50 +34,17 @@ dist/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
-# Build directories
-target/
-.gradle/
-*.class
-*.jar
-*.war
-*.ear
-
-# Python specific
-__pycache__/
-*.py[cod]
-*$py.class
-*$pycache$/
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage.*
-.cache/
-.pytest_cache/
-.mypy_cache/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -96,24 +67,4 @@ yarn-error.log*
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Julia
-julia-*/
-*.ji
-*.jl.cov
-*.jl.log
-*.juliarc.jl.bak
-.JuliaProject.toml
-.JuliaManifest.toml
-.julia/
-
-# Ada specific
-*.ali
-*.o.d
-*.so
-*.dll
-*.exe
-obj/
-lib/
-
 ```
