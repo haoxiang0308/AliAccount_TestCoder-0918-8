@@ -1,18 +1,10 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsscript
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.opt
+# Zig build artifacts
+zig-cache/
+zig-out/
 
 # Dependencies
-.paket/
-packages/
-bin/
-obj/
+deps/
 
 # Logs and temp files
 *.log
@@ -22,13 +14,11 @@ obj/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.userprefs
-*.user
 
 # OS generated files
 .DS_Store
