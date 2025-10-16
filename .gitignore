@@ -1,5 +1,1 @@
-(data-fetch.service.ts is a source file, so no ignores needed)
-
-```ts
-
-```
+Nothing to ignore - the change list contains only a source code file (.scala) without any build artifacts, dependencies, or temporary files.
