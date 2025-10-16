@@ -1,29 +1,14 @@
 ```
-# Prolog related
-*.pl~
-*.pl.bak
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# CI/CD
+.github/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
 
 # Editors
 .vscode/
@@ -31,43 +16,36 @@ __pycache__/
 *.swp
 *.swo
 
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
 # System
 .DS_Store
 Thumbs.db
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build directories
-dist/
-build/
-target/
+# Compiled files
+*.pyc
 *.class
-
-# Package managers
-node_modules/
-.npm/
-.yarn/
-.pnpm/
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
+*.o
+*.exe
+*.dll
 *.so
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
+*.a
+*.obj
+*.out
 
 # Compressed files
 *.zip
@@ -92,14 +70,4 @@ pip-delete-this-directory.txt
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Gradle
-.gradle/
-build/
-
-# Virtual environments
-.venv/
-venv/
-env/
-ENV/
 ```
