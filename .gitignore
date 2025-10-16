@@ -1,16 +1,12 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-target/
-Cargo.lock
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -25,10 +21,15 @@ Cargo.lock
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Rust-specific
-**/target/
-Cargo.lock
+# Django specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+db.sqlite3
+media/
+staticfiles/
+.DS_Store
+Thumbs.db
 ```
