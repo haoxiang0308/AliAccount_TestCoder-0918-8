@@ -1,21 +1,30 @@
 ```
-# Temporary files
+# GraphQL files
+*.graphql
+
+# Temporary and backup files
 *.tmp
-*.temp
+*.bak
 *.swp
 *.swo
 
-# Configuration files
-*.env
-*.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
 # Logs
 *.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -40,36 +49,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp file with specific pattern from changes
-tmp.*.toml
 ```
