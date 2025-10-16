@@ -1,5 +1,23 @@
-(random_check_56d64939.ml is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Build system files
+*.Makefile
+Makefile_content
+dMIBOM5k.Makefile
 
-```ml
+# Temp files
+*.tmp
+*.swp
+*.swo
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
