@@ -1,3 +1,16 @@
 ```
-*.jsx
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+*.backup
+*.tmp
+
+# Dependencies
+.terraform.lock.hcl
+
+# Logs and temp files
+*.log
+*.tmp
 ```
