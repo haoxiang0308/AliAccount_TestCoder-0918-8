@@ -1,25 +1,48 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-
-# Dependencies
-*.jar
-lib/
-target/
-
-# Logs and temp files
+# Verilog/VHDL build artifacts
+*.vcd
+*.fst
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*.pb
+*.bin
+*.bit
+*.sof
+*.pof
+*.jdi
+*.qws
+*.qsf
+*.qpf
+*.sdf
+*.sdc
+*.sdb
+*.dsn
+*.drc
+*.rpt
+*.twr
+*.twx
+*.ncd
+*.ngc
+*.ngd
+*.ucf
+*.ut
+*.tcl
+*.jou
+*.xco
+*.xci
+*.bd
+*.ip_user_files/
+*.cache/
+*.hw/
+*.ip/
+*.sim/
+*.srcs/
+*.reports/
+*.runs/
+*.xpr
+*.xise
+*.ise
+*.gise
+*.bat
+*.sh
+*~
 ```
