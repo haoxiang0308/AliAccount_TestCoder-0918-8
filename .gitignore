@@ -1,52 +1,71 @@
 ```
-# GraphQL files
-*.graphql
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sc
 
-# Temporary and backup files
-*.tmp
-*.bak
-*.swp
-*.swo
+# Dependencies
+lib_managed/
+project/target/
+target/
+
+# Editors
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python artifacts (if any Python files exist)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# Node.js artifacts (if any JS files exist)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+
+# Testing
+*.test.js
+*.spec.js
+test-results/
+
+# Distribution artifacts
+dist/
+build/
 *.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
 ```
