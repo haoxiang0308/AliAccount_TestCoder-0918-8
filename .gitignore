@@ -1,34 +1,45 @@
 ```
-# Compiled and build artifacts
+# Compiled Python files
 *.pyc
 __pycache__/
-*.o
-*.obj
 
 # Dependencies
 .venv/
 venv/
+pip-log.txt
+pipenv.lock
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Coverage
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Coverage reports
 .coverage
-coverage/
 htmlcov/
+coverage/
 
-# Python cache
-.mypy_cache/
+# Pytest
 .pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# System files
+.DS_Store
+Thumbs.db
 ```
