@@ -1,38 +1,36 @@
 ```
-# GraphQL
-*.graphql
+# Compiled and binary files
+*.o
+*.obj
+*.out
 
 # Dependencies
 node_modules/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
 venv/
-env/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
@@ -40,18 +38,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build artifacts
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-target/
-.gradle/
 
 # Compressed files
 *.zip
