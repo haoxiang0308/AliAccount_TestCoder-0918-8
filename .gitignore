@@ -1,7 +1,15 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-
-# Compressed archive
-zig.tar.xz
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
