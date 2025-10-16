@@ -1,15 +1,30 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Compiled files
+*.beam
+*.o
+*.obj
+
+# Erlang/OTP specific
+.eunit/
+.coverage/
+.erlang.cookie
+
+# Dependencies
+rebar3/
+_rebuild/
+ebin/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.out
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
