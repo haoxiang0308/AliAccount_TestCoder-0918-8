@@ -1,46 +1,4 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-
-# Compiled files
-*.o
-*.so
-*.dll
-*.dylib
-
-# Dependencies
-renv/
-packrat/
-lib/
-libs/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.Rproj
-.Rproj.user/
-
-# Output files from plots
-*.png
-*.jpg
-*.jpeg
-*.pdf
-*.svg
-*.bmp
-*.gif
+# Compiled and build artifacts
+*.fs
 ```
