@@ -1,3 +1,4 @@
 ```
-*.tsbuildinfo
+# Compiled and build artifacts
+*.fs
 ```
