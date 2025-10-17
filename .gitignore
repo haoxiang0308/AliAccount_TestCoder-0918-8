@@ -1,1 +1,20 @@
-(lambda_function_success.py is a source file, so no ignores needed)
+```
+# Assembly files that might be generated during build process
+*.o
+*.obj
+*.out
+
+# Build artifacts
+build/
+dist/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+```
