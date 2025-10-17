@@ -1,3 +1,22 @@
-Nothing should be ignored in this case, as the added file `user_schema.graphql` is a source code file that should be tracked in version control. The change list contains only a GraphQL schema file, which is a legitimate source file, and no build artifacts, dependencies, or temporary files that would warrant ignoring.
+```
+# Compiled and build artifacts
+*.class
+*.groovy.class
 
-Therefore, the .gitignore should remain empty.
+# Dependencies
+.gradle/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
