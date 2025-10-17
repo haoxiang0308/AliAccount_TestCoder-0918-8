@@ -1,4 +1,25 @@
 ```
-# Configuration files
-*.xml
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+_build/
+
+# Dependencies
+deps/
+_rebar/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
