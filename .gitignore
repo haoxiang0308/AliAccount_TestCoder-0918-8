@@ -1,1 +1,38 @@
-(empty)
+```
+# R build artifacts
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+renv/
+packrat/
+```
