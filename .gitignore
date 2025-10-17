@@ -1,10 +1,13 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-deps/
+.Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -14,13 +17,13 @@ deps/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
