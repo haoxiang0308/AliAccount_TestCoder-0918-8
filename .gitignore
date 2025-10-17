@@ -1,23 +1,13 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-
-# Compiled files
-*.o
-*.so
-*.dll
-*.dylib
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-renv/
-packrat/
-lib/
-libs/
+.venv/
+venv/
+pip-log.txt
+pipenv.lock
 
 # Logs and temp files
 *.log
@@ -27,20 +17,19 @@ libs/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.Rproj
-.Rproj.user/
 
-# Output files from plots
-*.png
-*.jpg
-*.jpeg
-*.pdf
-*.svg
-*.bmp
-*.gif
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
