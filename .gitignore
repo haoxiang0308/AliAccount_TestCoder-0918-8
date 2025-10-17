@@ -1,29 +1,60 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+python/
+venv/
+env/
+ENV/
+.venv/
+.env/
+.env.local
+.env.
+*.env
+*.env.*
+.envrc
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+.nox/
+.tox/
+.hypothesis/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+*.db
+*.db-journal
 
 # Logs
 *.log
+*.out
+*.pid
+*.seed
 
-# Environment files
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+VolumeIcon.icns
 
-# Editor/IDE files
+# Editor
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Backup files
 *~
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
