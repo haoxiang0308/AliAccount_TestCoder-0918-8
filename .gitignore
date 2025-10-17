@@ -1,1 +1,3 @@
-(recipe_12345.rb is a source code file, not a build artifact, dependency, or temp file)
+(get_processes.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
+
+(empty - output nothing)
