@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as they are only Lua source files (.lua) which are source code and not build artifacts, dependencies, or temporary files.
+Nothing should be ignored in this case, as the added files are all source code files (.py) and an image file (.jpg), which are not build artifacts, dependencies, or temporary files.
