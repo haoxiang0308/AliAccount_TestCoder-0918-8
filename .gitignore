@@ -1,23 +1,31 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.packages
-*.dart.js
-*.dart.js.map
-*.part.js
-*.part.js.map
-build/
-*.uncheck
-*.uncheck.*.uncheck
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.rel
 
 # Dependencies
-pubspec.lock
+rebar3/
+_rebuild/
+ebin/
 
-# Logs
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
 *.log
+*.tmp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
