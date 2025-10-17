@@ -1,1 +1,44 @@
-(circle_area_255606.lua)
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# Dependencies
+_dune/
+.opam/
+esy.lock/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+_coverage/
+_coverage_report/
+*.coverage
+
+# Build directories
+_build/
+dist/
+target/
+```
