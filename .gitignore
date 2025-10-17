@@ -1,47 +1,42 @@
 ```
 # Compiled and build artifacts
-target/
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-Cargo.lock
-vendor/
+lib/
+target/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Rust-specific
-**/*.rs.bk
+# Package manager
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
-
-Wait, let me reconsider this. The added files are just source code files (`.rs`, `.toml`) and a JSON file. No build artifacts, dependencies, or temporary files are present in the changes. Following rule #6:
-
-(empty)
