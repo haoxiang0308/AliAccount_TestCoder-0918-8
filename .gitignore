@@ -1,25 +1,26 @@
 ```
-# Ruby specific
-*.rb~
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Dependencies
+build/
+dist/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-*.env.*
-
-# Dependencies
-vendor/bundle/
-.bundle/
-
-# System files
-.DS_Store
-Thumbs.db
+.env.*
 ```
