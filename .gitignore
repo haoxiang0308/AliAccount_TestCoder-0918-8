@@ -1,3 +1,27 @@
-(config_01234.toml is a config file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+ebin/
+_build/
 
-(empty — output nothing)
+# Dependencies
+rebar3/
+.erlang.mk/
+/deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
