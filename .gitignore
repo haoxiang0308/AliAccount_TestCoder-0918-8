@@ -1,49 +1,70 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.class
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Haskell specific
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+*.hie
+*.dump-* 
+*.eventlog
+*.aux
+*.hp
+*.prof
+*.s
+*.bin
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Build directories
-dist/
-build/
-target/
-*.jar
-*.war
-*.zip
-*.tar.gz
-
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+zig-cache/
+zig-out/
+julia-*/
+cabal/
+.direnv/
+
+# OS generated files
 .DS_Store
 Thumbs.db
-*.tmp
-*.log
+ehthumbs.db
+Icon?
+.apdisk
 
-# Coverage and testing
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
-*.coverage
+
+# MyPy cache
 .mypy_cache/
 .pytest_cache/
 
