@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing should be ignored based on the provided file changes, as they only contain source files (.py, .txt) without any build artifacts, dependencies, or temporary files.
