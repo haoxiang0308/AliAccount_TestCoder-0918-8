@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes, as they only contain source code files (.py files) without any build artifacts, dependencies, or temporary files.
+```fsharp
+# Compiled and build artifacts
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.opt
+*.obj
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Editors
+.vs/
+.vim/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
