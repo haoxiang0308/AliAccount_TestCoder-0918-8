@@ -1,4 +1,16 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.o
+*.ali
+*.adb~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
