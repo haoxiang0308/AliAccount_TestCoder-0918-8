@@ -1,18 +1,12 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Zig compiler distribution
+zig-*/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Temporary and data files
+*.dat
+*.txt
 
-# Logs
-*.log
+# Compressed archives
+*.tar.xz
 
-# Backup files
-*~
-.#*
 ```
