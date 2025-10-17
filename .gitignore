@@ -1,11 +1,5 @@
-```
-# XML files (temporary/intermediate files)
-*.xml
+(date-formatter-pipe-4d8c4d25.ts is a source code file, so no ignores needed)
 
-# Temp files
-*.tmp
-*.temp
+```ts
 
-# Logs
-*.log
 ```
