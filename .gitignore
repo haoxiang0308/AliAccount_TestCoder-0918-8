@@ -1,10 +1,9 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
+# Temporary files
+*.tmp
+*.temp
+tmp.*
 
-# R build artifacts
-*.RData
-*.Rhistory
-.Rproj.user/
+# Configuration files (if they follow pattern)
+*.ini
 ```
