@@ -1,29 +1,35 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Python compiled files
-*.pyc
-__pycache__/
+# Dependencies
+vendor/
+*.mod
+*.sum
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.test
+*.prof
+cover.out
 ```
