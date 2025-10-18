@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.json
-server_config_*.json
-```
+Nothing to ignore - the added file '0jmplvxc8g.py' is a Python source file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
