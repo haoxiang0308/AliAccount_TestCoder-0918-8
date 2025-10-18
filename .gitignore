@@ -1,10 +1,8 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# GraphQL schema files are source code - don't ignore them
+# a90cdc650220ee0c.graphql
+# schema.graphql
 
-#Temp files
-*.tmp
+# No build artifacts, dependencies, or temp files detected in changes
+# Only GraphQL source files were added, which should be versioned
 ```
