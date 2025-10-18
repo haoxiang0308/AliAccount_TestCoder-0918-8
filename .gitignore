@@ -1,46 +1,58 @@
 ```
-# Backup and temporary files
-*~
-*.bak
-*.tmp
-
-# Haskell specific
-*.hi
+# Binaries
 *.o
-*.dyn_o
+*.obj
+*.a
 *.so
-*.dylib
 *.dll
+*.exe
+*.out
 
-# Cabal/Stack build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-.cache/
-build/
-*.prof
-*.v1
-*.v2
+# Dependencies
+vendor/
 
-# GHCi files
-.hie
+# Logs
 *.log
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Temporary files
+*.tmp
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Go specific
+*.a
+*.test
+*.prof
+cover.out
+go.sum
 
 # Compressed files
 *.zip
