@@ -1,1 +1,7 @@
-(view_9823.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
+
+# If the SQL file contains sensitive data, you might want to be more specific
+# insert_users_query_*.sql
+```
