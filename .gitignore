@@ -1,0 +1,5 @@
+```
+# Configuration files
+*.json
+server_config_*.json
+```
