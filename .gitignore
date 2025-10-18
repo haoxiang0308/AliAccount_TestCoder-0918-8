@@ -1,12 +1,42 @@
-```
-# Compiled and build artifacts
-*.html
+```fsharp
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
 
-# Logs and temp files
-*.tmp
+# Build output
+bin/
+obj/
+out/
+output/
+
+# Dependencies
+packages/
+.paket/
+
+# Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+TestResults/
 ```
