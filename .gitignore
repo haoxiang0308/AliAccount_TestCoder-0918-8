@@ -1,19 +1,19 @@
 ```
-# Compiled files
-*.m~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Backup files
-*~
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# MATLAB specific
-*.mat
-*.fig
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -24,30 +24,18 @@
 .vscode/
 .idea/
 
-# Logs
-*.log
-
-# Coverage reports
+# Coverage and testing
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# Distribution / build artifacts
-dist/
-build/
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
 .pytest_cache/
 .mypy_cache/
+
+# Distribution and build
+dist/
+build/
+target/
+.gradle/
 
 # System files
 .DS_Store
