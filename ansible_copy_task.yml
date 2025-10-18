@@ -1,0 +1,13 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy a file and save with random name
+      copy:
+        src: /etc/hosts  # Source file to copy
+        dest: "/tmp/copy_{{ 999999 | random | to_uuid }}.txt"  # Destination with random name
+      register: copy_result
+
+    - name: Display the name of the copied file
+      debug:
+        msg: "File copied to: {{ copy_result.dest }}"
