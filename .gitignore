@@ -1,24 +1,5 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
+(swift file is source code, no build artifacts or temp files in changes - output empty)
 
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
+```swift
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
