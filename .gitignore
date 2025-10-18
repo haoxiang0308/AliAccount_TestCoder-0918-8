@@ -1,1 +1,29 @@
-(bar_chart_12345.r)
+```
+# Compiled and build artifacts
+*.fs
+*.fsi
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
