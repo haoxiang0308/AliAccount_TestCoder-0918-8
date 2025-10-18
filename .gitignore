@@ -1,18 +1,14 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Protobuf generated files
-*.pb.go
-*.pb.py
-*.pb.js
-*.proto.bak
+*.ji
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.julia/
+.julia-*/
+julia-*/
 
 # Logs and temp files
 *.log
@@ -27,20 +23,4 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-*.whl
-*.egg
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
