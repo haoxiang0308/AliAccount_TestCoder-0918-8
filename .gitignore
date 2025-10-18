@@ -1,38 +1,36 @@
 ```
-# Compiled files
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+target/
 
 # Dependencies
-.nimble/
-nimcache/
+lib_managed/
+project/project/
+project/target/
+
+# Editors
+.idea/
+.vscode/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
