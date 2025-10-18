@@ -1,18 +1,16 @@
 ```
 # Compiled and build artifacts
-*.fs
-*.fsi
-*.exe
-*.dll
-*.so
 *.o
 *.obj
-*.out
+*.mod
+*.exe
 
 # Dependencies
-.paket/
-bin/
-obj/
+build/
+dist/
+*.so
+*.dylib
+*.dll
 
 # Logs and temp files
 *.log
@@ -23,7 +21,28 @@ obj/
 .vscode/
 .idea/
 
-# OS generated files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.pyd
+
+# Other common ignores
 .DS_Store
 Thumbs.db
+.nyc_output
+coverage.xml
+*.gcov
+*.lcov
 ```
