@@ -1,1 +1,31 @@
-Nothing should be ignored since only a source code file (.ml) was added.
+```
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+
+# F# specific
+*.nupkg
+*.snupkg
+```
