@@ -1,8 +1,4 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-
-# Configuration files
-*.yml
-*.yaml
+# Build artifacts and generated files
+*.json
 ```
