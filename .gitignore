@@ -1,1 +1,10 @@
-(bar_chart_12345.r)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
