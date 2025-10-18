@@ -1,4 +1,5 @@
 ```
-# Process simulation output files
-*.txt
+# Script backup files
+*.sh~
+*~
 ```
