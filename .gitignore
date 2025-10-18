@@ -1,5 +1,29 @@
 ```
-# Configuration files
-*.json
-server_config_*.json
+# Log files
+*.log
+
+# Perl compiled files
+*.plc
+*.plx
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 ```
