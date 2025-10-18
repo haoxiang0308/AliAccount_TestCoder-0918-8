@@ -1,26 +1,41 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+*.pyc
+__pycache__/
 
 # Dependencies
-_deps/
-ebin/
-include/
+venv/
+.venv/
+pip-log.txt
+pip-selfcheck.json
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*~
+*.bak
+*.backup
 ```
