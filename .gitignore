@@ -1,24 +1,15 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration backup
-*.ini.bak
-*.cfg.bak
-
-# Logs
+# LaTeX build artifacts
+*.aux
 *.log
-
-# Temporary files
-*.tmp
-*.temp
-*~
-```
-
-Wait, let me reconsider this. The only file added is `db_config.ini`, which appears to be a configuration file that should likely be tracked in version control, not ignored. There are no build artifacts, dependency directories, or temporary files in the changes that would require ignoring.
-
-```
-
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
