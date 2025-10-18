@@ -1,5 +1,11 @@
-(swift file is source code, no build artifacts or temp files in changes - output empty)
+```
+# PowerShell script backup/temp files
+*.ps1
 
-```swift
+# Temp files
+*.tmp
+*.swp
 
+# Logs
+*.log
 ```
