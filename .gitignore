@@ -1,35 +1,31 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Temporary/perl-specific files
+*.pl~
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Backup files
+*~
+.swp
+.swo
 
-# Logs and temp files
+# Log files
 *.log
-*.tmp
-*.swp
 
-# Environment
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build directories
-build/
-dist/
-target/
+# OS files
+.DS_Store
+Thumbs.db
 ```
