@@ -1,23 +1,16 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
+*.vcd
+*.vvp
+*.bin
 *.out
+*.obj
+*.o
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+.verilog/
+.vivado/
+.ise/
 
 # Logs and temp files
 *.log
@@ -29,48 +22,59 @@ venv/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Simulation and synthesis files
+sim/
+synth/
+*.fst
+*.ghw
+*.vcd
+*.dump
+*.log
+*.lst
+*.mif
+*.hex
+*.bit
+*.jed
+*.svf
+*.pcf
+*.sdf
+*.spe
+*.dsn
+*.bmm
+*.mmi
+*.xco
+*.xci
+*.prj
+*.pcf
+*.ucf
+*.xdc
+*.sdc
+*.tcl
+*.sv
+*.vhd
+*.vhdl
+*.edf
+*.edn
+*.ngc
+*.ngd
+*.bit
+*.mcs
+*.hex
+*.bin
+*.prm
+*.xdl
+*.xdlx
+*.xst
+*.lso
+*.ut
+*.unp
+*.drc
+*.bpa
+*.xml
+*.wdb
+*.wlf
+*.dsn
+*.bak
+*.~*
+*~
 ```
