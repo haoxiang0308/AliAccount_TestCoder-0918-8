@@ -1,15 +1,40 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Build output
+bin/
+obj/
+out/
+dist/
+
+# Dependencies
+.paket/
+packages/
+
+# Editor/IDE
+.vs/
+.vscode/
+*.userprefs
+*.user
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
 ```
