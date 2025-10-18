@@ -1,7 +1,15 @@
 ```
-# Compiled and build artifacts
+# GraphQL
+*.graphql
+*.gql
+
+# Dependencies
+node_modules/
+
+# Compiled/Generated
 *.pyc
 __pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -10,40 +18,40 @@ __pycache__/
 *.a
 *.out
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Build artifacts
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+*.min.js
+*.bundle.js
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Virtual environments
+venv/
+.venv/
 .env
 .env.local
 .env.*
 
-# Editors
+# IDE/Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# System files
+# Logs
+*.log
+
+# OS files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Testing
+.coverage
 coverage/
 htmlcov/
-.coverage
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip
