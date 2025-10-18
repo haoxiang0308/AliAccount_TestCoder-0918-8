@@ -1,1 +1,46 @@
-Nothing should be ignored since only a Scala source file was added.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Protobuf generated files
+*.pb.go
+*.pb.py
+*.pb.js
+*.proto.bak
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.whl
+*.egg
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
