@@ -1,7 +1,15 @@
 ```
-# Swap result files
-swap_result_*.txt
-
-# Swap template
-swap_template
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
