@@ -1,28 +1,29 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.class
+*.dll
+*.so
+*.a
+*.exe
 *.out
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
@@ -32,10 +33,24 @@ target/
 .DS_Store
 Thumbs.db
 
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Compressed files
 *.zip
@@ -60,4 +75,43 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Flutter specific
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.build/
+ios/.symlinks/
+**/ios/.symlinks/
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+*.g.dart
+*.freezed.dart
+*.config.dart
+*.gen.dart
+*.gr.dart
+*.g.part
+*.freezed.part
+*.config.part
+*.gen.part
+*.gr.part
+*.g.dart
+*.freezed.dart
+*.config.dart
+*.gen.dart
+*.gr.dart
+*.g.part
+*.freezed.part
+*.config.part
+*.gen.part
+*.gr.part
+*.iml
+*.lock
+*.tmp
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
