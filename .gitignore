@@ -1,5 +1,4 @@
 ```
-# Temporary files
-*.tmp
-tmp.*/
+# GraphQL schema files
+schema.graphql
 ```
