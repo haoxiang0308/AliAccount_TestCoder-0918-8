@@ -1,12 +1,19 @@
 ```
-# Compiled and build artifacts
-*.html
-
-# Logs and temp files
+#Temp files
 *.tmp
-*.log
+*.temp
+tmp.*
 
-# Editors
+#Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
 ```
