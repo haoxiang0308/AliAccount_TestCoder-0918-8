@@ -1,8 +1,24 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# a90cdc650220ee0c.graphql
-# schema.graphql
+# Environment files
+.env
+.env.local
+*.env.*
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only GraphQL source files were added, which should be versioned
+# Configuration backup
+*.ini.bak
+*.cfg.bak
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider this. The only file added is `db_config.ini`, which appears to be a configuration file that should likely be tracked in version control, not ignored. There are no build artifacts, dependency directories, or temporary files in the changes that would require ignoring.
+
+```
+
 ```
