@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes. The added file '2cvg0ew2y6.py' is a source code file that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Configuration files that might contain sensitive data
+*config*.ini
+db_config_*.ini
+```
