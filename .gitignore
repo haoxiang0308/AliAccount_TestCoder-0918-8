@@ -1,30 +1,4 @@
 ```
-# Compiled and build artifacts
-*.fsx~
-*.fsi~
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and binary files
+*.fs
 ```
