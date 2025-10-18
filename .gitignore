@@ -1,19 +1,13 @@
 ```
 # Compiled and build artifacts
 *.beam
-*.app
-*.beam/
+*.ez
 ebin/
 _build/
 
 # Dependencies
 deps/
-_rebar/
-_rebuild/
-
-# Logs and temp files
-*.log
-erl_crash.dump
+node_modules/
 
 # Editors
 .vscode/
@@ -21,7 +15,16 @@ erl_crash.dump
 *.swp
 *.swo
 
-# System
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+cover/
+.coverage
 ```
