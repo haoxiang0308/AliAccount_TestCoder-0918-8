@@ -1,3 +1,4 @@
-(postgres_connection_script.py and px6uph66nl.py are source code files, no build artifacts, dependencies, or temp files in the changes)
-
-(empty - no output)
+```
+# Compiled and build artifacts
+*.fs
+```
