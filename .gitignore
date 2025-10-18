@@ -1,3 +1,36 @@
-(postgres_connection_script.py and px6uph66nl.py are source code files, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-(empty - no output)
+# Dependencies
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+```
