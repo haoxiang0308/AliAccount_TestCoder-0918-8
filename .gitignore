@@ -1,11 +1,28 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Build directories
+dist/
+build/
 ```
