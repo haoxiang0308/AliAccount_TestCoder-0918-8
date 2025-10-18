@@ -1,1 +1,35 @@
-(userInterface.ts is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# Dependencies and build directories
+mexw*
+build/
+dist/
+*.mex*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
