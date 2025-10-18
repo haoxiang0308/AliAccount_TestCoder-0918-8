@@ -1,13 +1,30 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Logs
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
 ```
