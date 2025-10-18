@@ -1,26 +1,5 @@
-```
-# Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+(index.html is a source file, so no .gitignore rules needed)
 
-# Dependencies
-_deps/
-ebin/
-include/
+```html
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
 ```
