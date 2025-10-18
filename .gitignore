@@ -1,13 +1,13 @@
 ```
 # Compiled and build artifacts
-*.ji
+*.class
 *.o
 *.obj
+*.out
 
 # Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
+target/
+.libs/
 
 # Logs and temp files
 *.log
