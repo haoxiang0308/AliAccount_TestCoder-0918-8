@@ -1,43 +1,12 @@
 ```
 # Compiled and build artifacts
-*.class
-*.groovy.class
+*.ex~
 
-# Dependencies
-.gradle/
-build/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Editor/IDE files
 *.swp
 *.swo
+*.tmp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
