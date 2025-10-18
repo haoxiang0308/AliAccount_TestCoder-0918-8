@@ -1,46 +1,67 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Protobuf generated files
-*.pb.go
-*.pb.py
-*.pb.js
-*.proto.bak
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# CI/CD
+.github/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.ENV
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
-coverage/
-htmlcov/
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 
-# Distribution / packaging
+# Build artifacts
 dist/
 build/
-*.egg-info/
-*.whl
 *.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+.eggs/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+area/
 
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 ```
