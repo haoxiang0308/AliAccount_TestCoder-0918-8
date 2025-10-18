@@ -1,42 +1,7 @@
 ```
-# Compiled Java files
-*.class
+# Swap result files
+swap_result_*.txt
 
-# Package files
-*.jar
-*.war
-*.ear
-
-# Build directories
-target/
-build/
-dist/
-
-# Dependencies
-lib/
-libs/
-
-# IDE files
-.classpath
-.project
-.settings/
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Temporary files
-*.tmp
-*.temp
-*~
+# Swap template
+swap_template
 ```
-
-Wait, let me reconsider. The only added file is `HelloWorld32288.java` which is a source code file. There are no build artifacts, dependency directories, or temporary files in the changes list. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
-
-(empty — output nothing)
