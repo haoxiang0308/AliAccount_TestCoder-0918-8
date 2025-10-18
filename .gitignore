@@ -1,23 +1,32 @@
 ```
 # Compiled files
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
 *.exe
+*.out
 
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-*~
-```
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
 
-Wait, let me reconsider. The added files are just `.m` files (MATLAB files), which are source code files. These should not be ignored. Looking at the rules again - if the change list contains only source files like `.m`, `.py`, `.js`, etc., and no build artifacts, dependencies, or temp files, then the output should be empty.
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-Since only `.m` files were added (which are source code), no .gitignore rules are needed.
+# Logs and temp files
+*.log
+*.tmp
 
-```  
+# Environment
+.env
+.env.local
+*.env.*
 ```
