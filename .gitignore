@@ -1,1 +1,27 @@
-(bar_chart_12345.r)
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.beam/
+ebin/
+_build/
+
+# Dependencies
+deps/
+_rebar/
+_rebuild/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
