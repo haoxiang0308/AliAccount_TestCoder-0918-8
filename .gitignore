@@ -1,5 +1,10 @@
 ```
-# Configuration files
-*.json
-server_config_*.json
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
+
+#Temp files
+*.tmp
 ```
