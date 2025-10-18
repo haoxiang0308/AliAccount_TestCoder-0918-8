@@ -1,22 +1,43 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.fs
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.Python
+*.so
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Backup files
-*~
-\#*\#
 ```
