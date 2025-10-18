@@ -1,0 +1,76 @@
+/* CSS Rotation Animation */
+
+/* Basic rotating element */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotateAnimation 2s linear infinite;
+}
+
+/* Keyframes for the rotation animation */
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative rotation with different timing function */
+.rotating-slow {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotateAnimation 4s ease-in-out infinite;
+}
+
+/* Faster rotation */
+.rotating-fast {
+  width: 60px;
+  height: 60px;
+  background-color: #2ecc71;
+  margin: 50px auto;
+  animation: rotateAnimation 0.5s linear infinite;
+}
+
+/* Continuous rotation with 3D effect */
+.rotating-3d {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(45deg, #9b59b6, #3498db);
+  margin: 50px auto;
+  animation: rotate3d 3s linear infinite;
+}
+
+@keyframes rotate3d {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+  }
+}
+
+/* Pulsing rotation animation */
+.pulse-rotate {
+  width: 100px;
+  height: 100px;
+  background-color: #f39c12;
+  margin: 50px auto;
+  animation: 
+    rotateAnimation 1.5s linear infinite,
+    pulseAnimation 2s ease-in-out infinite alternate;
+}
+
+@keyframes pulseAnimation {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  100% {
+    transform: scale(1.2) rotate(360deg);
+  }
+}
