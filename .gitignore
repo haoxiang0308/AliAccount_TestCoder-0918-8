@@ -1,26 +1,23 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+*.pyc
+__pycache__/
 
 # Dependencies
-_deps/
-ebin/
-include/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# Docker
+Dockerfile.*
 ```
