@@ -1,8 +1,52 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# a90cdc650220ee0c.graphql
-# schema.graphql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only GraphQL source files were added, which should be versioned
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Distribution files
+dist/
+build/
+target/
+*.tar
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
