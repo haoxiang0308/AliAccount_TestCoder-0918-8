@@ -1,10 +1,24 @@
 ```
 # Compiled and build artifacts
-*.asm
+*.ji
 *.o
 *.obj
-*.out
 
-#Temp files
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.mem
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
