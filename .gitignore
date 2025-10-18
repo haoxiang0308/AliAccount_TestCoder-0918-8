@@ -1,5 +1,35 @@
-(useCounter.jsx is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-```gitignore
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
 ```
