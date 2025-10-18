@@ -1,7 +1,12 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Serverless framework
+.serverless/
+.serverless_plugins/
+
+# Environment files
+.env
+.env.local
+.env.
 
 # Logs
 *.log
@@ -10,38 +15,54 @@ __pycache__/
 *.tmp
 *.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
+# IDE
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
-
-# Python cache
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
 .mypy_cache/
 .pytest_cache/
-
-# Build directories
-dist/
-build/
-target/
-
-# Virtual environments
-.venv/
-venv/
+.hypothesis/
 
 # Node.js
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output
+coverage/
+*.lcov
 
-# Gradle
-.gradle/
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Compressed files
 *.zip
@@ -66,4 +87,8 @@ node_modules/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
 ```
