@@ -1,1 +1,41 @@
-(view_9823.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.so
+.Cython/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+```
