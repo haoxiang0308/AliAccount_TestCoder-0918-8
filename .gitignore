@@ -1,40 +1,35 @@
 ```
-# Jenkins artifacts
-build/
-target/
-dist/
-*.war
-*.jar
-*.zip
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-.Python
-env/
-.venv*/
-
-# Logs
-*.log
-*.out
-*.err
-
-# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
@@ -42,15 +37,16 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-*.coverage
 
-# Python
-*.pyc
-*.pyo
-*.pyd
-.Python
-__pycache__/
-*.so
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
