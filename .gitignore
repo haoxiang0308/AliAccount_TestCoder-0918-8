@@ -1,29 +1,38 @@
 ```
-# Log files
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
 *.log
-
-# Perl compiled files
-*.plc
-*.plx
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
-.coverage
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
