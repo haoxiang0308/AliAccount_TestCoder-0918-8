@@ -1,15 +1,37 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
+# Temporary files and system files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*~
+```
+
+Wait, looking at the added files again - they appear to be temporary/backup files with timestamps in their names, but they're not following common patterns that should be ignored. The files like `.hello`, `1760824300747613409.hello`, etc. don't match standard patterns that should be automatically ignored.
+
+Actually, these look like temporary or generated files based on the naming pattern with timestamps. Let me reconsider:
+
+```
+# Temporary files with timestamp patterns
+*.[0-9]*.hello
+*.[0-9]*.asm
+*.[0-9]*.js
+*.[0-9]*.php
+*.[0-9]*.pl
+*.[0-9]*.sh
+
+# Backup and temporary files
+*.tmp
+*.bak
+*~
 ```
