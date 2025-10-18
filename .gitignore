@@ -1,10 +1,19 @@
 ```
-# Generated/Output files
-*.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -15,41 +24,24 @@
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
 *.pyo
 *.pyd
+.Python
+*.so
+*.egg-info/
 
-# Node.js
-node_modules/
+# Backup files
+*~
+*.bak
+*.swp
 
-# Build directories
-dist/
-build/
-target/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
