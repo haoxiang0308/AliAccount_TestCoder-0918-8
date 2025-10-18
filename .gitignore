@@ -1,4 +1,1 @@
-```
-# Configuration file for Ansible
-ansible_task_copy_file_*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'nz4vpndg.py' is a source code file that should be tracked in version control.
