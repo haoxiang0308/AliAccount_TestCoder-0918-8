@@ -1,10 +1,4 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-
-#Temp files
-*.tmp
+# Compiled files
+*.fs
 ```
