@@ -1,11 +1,15 @@
 ```
 # Compiled and build artifacts
 *.class
-*.groovy.class
+*.jar
+*.war
+*.ear
+*.scala_bak
+*.sc_bak
 
 # Dependencies
-.gradle/
-build/
+lib_managed/
+project/
 target/
 
 # Logs and temp files
@@ -13,29 +17,16 @@ target/
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
