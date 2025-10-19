@@ -1,24 +1,94 @@
 ```
-# Environment files
+# Zig compiler and related artifacts
+zig-*/
+zig_*
+zig.tar.*
+zig_executable
+zig_index.json
+
+# Temporary extraction directory
+temp_extract/
+
+# Compressed archives
+*.tar.xz
+*.gz
+*.zip
+*.rar
+*.7z
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Build artifacts and dependencies
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.pyc
+__pycache__/
+*.class
+*.jar
+*.war
+*.ear
+*.swf
+*.swo
+*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
+mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+target/
+.gradle/
+.cargo/
+.go/
+.dart_tool/
+build/
+dist/
+tmp/
+*.egg-info/
 
-# Configuration backup
-*.ini.bak
-*.cfg.bak
-
-# Logs
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.log
-
-# Temporary files
 *.tmp
-*.temp
-*~
-```
 
-Wait, let me reconsider this. The only file added is `db_config.ini`, which appears to be a configuration file that should likely be tracked in version control, not ignored. There are no build artifacts, dependency directories, or temporary files in the changes that would require ignoring.
+# System files
+.DS_Store
+Thumbs.db
 
-```
-
+# Documentation and generated files
+docs/
+doc/
+*.md5
+*.sha1
+*.sha256
 ```
