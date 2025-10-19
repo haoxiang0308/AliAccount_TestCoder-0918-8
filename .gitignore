@@ -1,50 +1,48 @@
 ```
-# Workflow files
-test_workflow_*.yml
-
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
-
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies and build artifacts
-node_modules/
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-*.class
+.Python
+*.so
+
+# Build artifacts
 *.o
 *.obj
-*.so
-*.dll
-*.exe
 *.out
-dist/
-build/
-target/
-.venv/
-venv/
-.env/
-.DS_Store
-Thumbs.db
+*.exe
+*.dll
+*.so
+*.a
 
-# Coverage and testing
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
-*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -69,4 +67,13 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
 ```
