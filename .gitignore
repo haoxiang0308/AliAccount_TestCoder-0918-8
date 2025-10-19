@@ -1,13 +1,26 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Julia specific
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dylib
+*.dll
 
 # Dependencies
-target/
-.libs/
+deps/
+build/
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
 
 # Logs and temp files
 *.log
@@ -15,34 +28,6 @@ target/
 *.swp
 
 # Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-.eggs/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-.tox/
-.coverage*
-nosetests.xml
+.julia_scratch/
+.julia/config/
 ```
