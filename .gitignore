@@ -1,15 +1,12 @@
 ```
-# Compiled files
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
+# Compiled and build artifacts
+*.solc
+*.abi
+*.bin
+*.json
 
 # Dependencies
-.nimble/
-nimcache/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -19,18 +16,11 @@ nimcache/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # OS generated files
 .DS_Store
