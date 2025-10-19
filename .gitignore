@@ -1,1 +1,7 @@
-Nothing should be ignored since only a Kotlin source file (.kt) was added, which is a source code file and not a build artifact, dependency, or temporary file.
+```
+# Executable files
+max_finder
+
+# Text result files
+*.txt
+```
