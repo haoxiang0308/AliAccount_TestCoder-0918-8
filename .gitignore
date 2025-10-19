@@ -1,24 +1,25 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
+*.m
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.zig-cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-cpan/
-local/
+# Environment
+.env
+.env.local
+*.env.*
 ```
