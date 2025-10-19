@@ -1,13 +1,16 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Erlang/OTP build artifacts
+.eunit/
+.coverage/
+.erlang.cookie
+*.beam
+*.app
+*.appup
+*.rel
 
 # Dependencies
-target/
-.libs/
+_rebuild/
+rebar3
 
 # Logs and temp files
 *.log
@@ -17,6 +20,8 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
