@@ -1,1 +1,19 @@
-Nothing to output - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Backup and temporary files
+*backup*
+*.tmp
+*.temp
+
+# Randomly generated files
+random_*.ml
+
+# Editor/IDE files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
