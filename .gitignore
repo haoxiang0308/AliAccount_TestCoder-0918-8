@@ -1,59 +1,53 @@
 ```
-# GraphQL files
-*.graphql
+# SQL files that might be generated or temporary
+*.sql
 
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+# Database-related files
+*.db
+*.sqlite
+*.sqlite3
 
 # Logs and temp files
 *.log
 *.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Editors
-.vscode/
-.idea/
-
-# System files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
+# Python
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
 *.so
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+.env/
+target/
+build/
+dist/
 
 # Compressed files
 *.zip
