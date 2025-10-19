@@ -1,59 +1,24 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.beam
+*.app
+*.ez
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+deps/
+_build/
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+erl_crash.dump
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-*.egg
-
-# Python
-*.pyc
-__pycache__/
-.Python
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 ```
