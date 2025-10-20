@@ -1,40 +1,26 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmi*
-*.cmo*
-*.cma*
-*.cmx*
-*.cmxa*
+*.m
 *.o
 *.obj
 *.out
 
 # Dependencies
-_dbuild/
-.opam/
-esy.lock/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+.julia/
+.zig/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
-# Coverage and testing
-_coverage/
-*.coverage
-htmlcov/
+# Environment
+.env
+.env.local
+*.env.*
 ```
