@@ -1,0 +1,8 @@
+# Scraped Page Titles
+
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
+URL: https://httpbin.org/robots.txt
+Title: No title found
+--------------------------------------------------
