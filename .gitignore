@@ -1,10 +1,19 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Environment files
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Environment
+.venv/
+venv/
 .env
 .env.local
 *.env.*
@@ -12,11 +21,13 @@
 # Logs
 *.log
 
-# System files
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
 .DS_Store
 Thumbs.db
-
-# Backup files
-*~
-\#*\#
 ```
