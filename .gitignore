@@ -1,33 +1,28 @@
 ```
-# Julia specific
-.julia/
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dylib
-*.dll
+# R-specific files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
 
-# Dependencies
-deps/
-build/
-
-# Compiled and build artifacts
+# Compiled files
 *.o
-*.obj
-*.a
-*.lib
 *.so
-*.dylib
 *.dll
-*.exe
+*.dylib
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
-.julia_scratch/
-.julia/config/
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, let me reconsider this. The added files are just `.r` files and a `.png` file. The `.r` files are source code and should not be ignored. The `.png` file is an image which should also not be ignored according to the rules.
+
+Actually, looking at the file changes again - only `.r` source files and a `.png` image file are being added. No build artifacts, dependencies, or temporary files are present in the changes.
+
+```
+
 ```
