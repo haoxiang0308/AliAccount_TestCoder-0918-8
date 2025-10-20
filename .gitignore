@@ -1,1 +1,19 @@
-(button_style_8472.css is a source code file, so no .gitignore content is needed)
+```
+# VBA/Basic build artifacts and temp files
+*.obj
+*.tlb
+*.vbw
+*.vba~
+*.bas~
+
+# Editor/IDE files
+*.tmp
+*.swp
+*.swo
+*.log
+
+# Backup files
+*~
+.#*
+.~*
+```
