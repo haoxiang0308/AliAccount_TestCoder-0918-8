@@ -1,31 +1,15 @@
 ```
-# Temporary/perl-specific files
-*.pl~
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Backup files
-*~
-.swp
-.swo
-
-# Log files
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
 ```
