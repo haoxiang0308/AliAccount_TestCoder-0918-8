@@ -1,9 +1,1 @@
-```
-# Temporary and test files
-*_test_file.txt
-test_file.txt
-*.tmp
-
-# Backup files
-backup_script.sh
-```
+Nothing should be ignored based on the provided file changes. The only added file is `hello_world.adb` which is a source code file and should not be ignored.
