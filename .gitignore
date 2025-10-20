@@ -1,45 +1,63 @@
 ```
-# Configuration files
-*.ini
+# Kotlin compiler and build artifacts
+kotlinc/
+*.jar
+*.zip
+*.sha256
+*.spdx.json
 
-# Environment files
+# Compiled Kotlin files
+*.class
+*.kotlin_metadata
+*.kotlin_built
+
+# Build directories
+build/
+dist/
+target/
+
+# Dependencies
+.gradle/
+.m2/
+.ivy2/
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
+.env.*
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Python
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python cache (if any Python scripts exist)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-*.so
 
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.env/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# Compression files
+# Zip and compressed files
 *.zip
 *.gz
 *.tar
