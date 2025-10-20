@@ -1,18 +1,22 @@
 ```
-# Puppet files
-*.pp.bak
-*.pp~
+# Temporary/shell script artifacts
+check_disk_usage_*.sh
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
+# Environment and config
 .env
 .env.local
 *.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
