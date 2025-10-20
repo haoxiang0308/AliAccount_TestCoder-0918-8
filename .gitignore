@@ -1,4 +1,50 @@
 ```
-# Compiled and build artifacts
-*.r
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Build artifacts
+build/
+target/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
 ```
