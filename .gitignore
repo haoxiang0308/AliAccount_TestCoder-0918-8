@@ -1,1 +1,29 @@
-Nothing to ignore - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files.
+```
+# PHP specific
+*.php~
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.swp
+.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
