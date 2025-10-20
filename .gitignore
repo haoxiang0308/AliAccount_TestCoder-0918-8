@@ -1,35 +1,37 @@
 ```
-# Compiled and build artifacts
-*.class
-*.groovy.class
+# Compiled Python files
+*.pyc
+__pycache__/
 
 # Dependencies
-.gradle/
-build/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build artifacts
+build/
+dist/
+target/
+*.o
+*.obj
+*.out
+
+# Coverage
 .coverage
 coverage/
 htmlcov/
-.mypy_cache/
-.pytest_cache/
 
 # System files
 .DS_Store
