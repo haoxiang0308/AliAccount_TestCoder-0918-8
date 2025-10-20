@@ -1,28 +1,27 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-ebin/
-_build/
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-deps/
-_rebar/
-_rebuild/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
-erl_crash.dump
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
