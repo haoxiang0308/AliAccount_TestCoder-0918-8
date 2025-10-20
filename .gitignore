@@ -1,1 +1,30 @@
-(variable_string.hcl is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Database files
+*.db
+
+# Python temp files
+*.pyc
+__pycache__/
+*.py~
+
+# Temporary scripts
+random_script_*.py
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
