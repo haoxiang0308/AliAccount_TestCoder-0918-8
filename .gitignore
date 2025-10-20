@@ -1,1 +1,6 @@
-(empty)
+```
+# GraphQL schema files
+*.graphql
+!schema.graphql
+!0928cfe4245e81bb.graphql
+```
