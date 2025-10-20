@@ -1,0 +1,9 @@
+URL: https://www.python.org
+Title: Welcome to Python.org
+--------------------------------------------------
+URL: https://httpbin.org/json
+Title: No title found
+--------------------------------------------------
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
