@@ -1,3 +1,32 @@
 ```
-*.toml
+# Compiled and build artifacts
+*.beam
+*.ez
+*.plt
+*.dump
+
+# Dependencies
+deps/
+_build/
+cover/
+ebin/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Elixir specific
+mix/
+*.lock
 ```
