@@ -1,12 +1,7 @@
 ```
-# Compiled and build artifacts
-*.html
+# CI/CD
+.gitlab-ci.yml
 
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
+# Temporary/Generated config files
+*.yml
 ```
