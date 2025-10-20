@@ -1,48 +1,33 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.mod
+*.smod
+*.exe
 
 # Dependencies
-.venv/
-venv/
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
+# Coverage and testing
 coverage/
 htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.libs/
-*.tar.gz
-*.whl
-dist/
-build/
-*.egg-info/
+*.coverage
+.pytest_cache/
+.mypy_cache/
 ```
