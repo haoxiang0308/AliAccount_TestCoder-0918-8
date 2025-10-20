@@ -1,34 +1,5 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(button-style-34a7b9.css is a source file, not a build artifact or temporary file, so no .gitignore rules needed)
 
-# Environment files
-.env
-.env.local
-*.env.*
+```text
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Virtual environments
-venv/
-.venv/
 ```
