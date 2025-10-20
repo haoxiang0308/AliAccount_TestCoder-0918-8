@@ -1,5 +1,1 @@
-```
-# Script backup files
-*.sh~
-*~
-```
+Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
