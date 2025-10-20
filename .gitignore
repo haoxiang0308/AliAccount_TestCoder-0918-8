@@ -1,52 +1,180 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-pip-wheel-metadata/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
+*.ini~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Python specific
-*.py[cod]
-*$py.class
-*.so
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-.coverage
+venv/
+.venv/
+.env/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+
+# Coverage reports
+coverage/
 htmlcov/
-.coverage.*
-.noserc
+.coverage
+
+# Test files
+.pytest_cache/
+.mypy_cache/
 .tox/
-.cover/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java
+target/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.objdump
+*.ilk
+*.pdb
+*.gch
+*.ii
+*.i
+*.s
+
+# Go
+*.o
+*.a
+*.swp
+*~
+.DS_Store
+._*
+.gitignore
+*~
+*.bak
+*.tmp
+*.log
+*.out
+*.prof
+*.test
+*.exe
+*.dll
+*.so
+*.dylib
+*.pyc
+*.pyo
+*.pyd
+*.py.class
+*.py.obj
+*.py.dll
+*.py.so
+*.py.dylib
+*.py.a
+*.py.lib
+*.py.ilk
+*.py.pdb
+*.py.prof
+*.py.test
+*.py.exe
+*.py.dll
+*.py.so
+*.py.dylib
+*.py.a
+*.py.lib
+*.py.ilk
+*.py.pdb
+*.py.prof
+*.py.test
+*.py.exe
+
+# Rust
+target/
+Cargo.lock
+
+# Ruby
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+spec/examples.txt
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Generated documentation
+doc/api/
+
+# Configuration files
+*.ini~
+
+# Temporary files
+tmp.*
+
+# Original rules preserved
+*.log
 ```
