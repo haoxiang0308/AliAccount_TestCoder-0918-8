@@ -1,63 +1,17 @@
-```
-# Kotlin compiler and build artifacts
-kotlinc/
-*.jar
-*.zip
-*.sha256
-*.spdx.json
-
-# Compiled Kotlin files
-*.class
-*.kotlin_metadata
-*.kotlin_built
-
-# Build directories
-build/
-dist/
-target/
-
-# Dependencies
-.gradle/
-.m2/
-.ivy2/
-node_modules/
-
-# IDE files
-.idea/
-.vscode/
-*.iml
-*.iws
-*.ipr
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python cache (if any Python scripts exist)
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-
-# Temporary files
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.log
 *.tmp
 *.swp
 *.swo
-
-# Zip and compressed files
 *.zip
 *.gz
 *.tar
@@ -80,4 +34,35 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDE
+.vscode/
+.idea/
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
