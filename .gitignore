@@ -1,1 +1,62 @@
-Nothing should be ignored based on the provided file changes. The added file 'ForwardMover_3lmXw0AH.cs' is a source code file that should be tracked in version control.
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+dist/
+build/
+target/
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+*.env.*
+.env
+.env.local
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+# Dependencies
+.venv/
+venv/
+node_modules/
+.julia/
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+# Editors and IDEs
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
