@@ -1,77 +1,17 @@
-```
-# Compiled Java/Scala classes
-*.class
-
-# Dependencies
-target/
-.libs/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.nox/
-.pytest_cache/
-.mypy_cache/
-
-# Node
-node_modules/
-
-# Ruby
-.bundle/
-vendor/bundle/
-vendor/ruby/
-
-# Go
+*.class
 *.o
-*.a
-*.so
-*.out
-
-# C/C++
 *.obj
 *.exe
 *.dll
 *.so
 *.a
-*.dylib
-
-# Rust
-target/
-Cargo.lock
-
-# Julia
-.julia/
-*.ji
-
-# Compressed files
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -94,4 +34,33 @@ Cargo.lock
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+
+#System files
+.DS_Store
+Thumbs.db
