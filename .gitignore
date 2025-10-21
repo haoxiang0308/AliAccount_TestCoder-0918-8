@@ -1,54 +1,34 @@
-```
-# Model files
-*.pth
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.class
 *.o
 *.obj
-*.so
-*.dll
 *.exe
-*.class
+*.dll
+*.so
+*.a
 *.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# Compressed files
+.mypy_cache/
+.pytest_cache/
+julia-*/
+zig*/
+.gradle/
+node_modules/
+venv/
+.venv/
 *.zip
 *.gz
 *.tar
@@ -71,4 +51,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
