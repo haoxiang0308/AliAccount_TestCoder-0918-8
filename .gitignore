@@ -1,28 +1,79 @@
-```
-# R-specific files
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-
-# Compiled files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
-*.so
+*.obj
+*.exe
 *.dll
-*.dylib
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.julia/
+.julia-*/
+julia-*/
+zig*/
+.gradle/
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*~
-```
+*.swp
+*.swo
+*.backup
+*.rej
 
-Wait, let me reconsider this. The added files are just `.r` files and a `.png` file. The `.r` files are source code and should not be ignored. The `.png` file is an image which should also not be ignored according to the rules.
+# Environment files
+.env
+.env.local
+.env.*
 
-Actually, looking at the file changes again - only `.r` source files and a `.png` image file are being added. No build artifacts, dependencies, or temporary files are present in the changes.
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-```
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+.coverage*
 
-```
+# System files
+.DS_Store
+Thumbs.db
