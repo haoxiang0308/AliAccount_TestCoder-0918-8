@@ -35,13 +35,9 @@
 *.swp
 *.swo
 *.env
-*.env.local
 *.env.*
-.DS_Store
-Thumbs.db
-.coverage
-coverage/
-htmlcov/
+.env
+.env.local
 #Dependencies
 node_modules/
 venv/
@@ -53,6 +49,13 @@ build/
 .pytest_cache/
 target/
 .gradle/
-#Editors
+#Editors and IDEs
 .vscode/
 .idea/
+#System files
+.DS_Store
+Thumbs.db
+#Coverage
+coverage/
+htmlcov/
+.coverage
