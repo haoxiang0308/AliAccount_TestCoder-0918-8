@@ -1,34 +1,9 @@
-```
-# Temporary files
-*.tmp
-*.temp
+# Zig compiler files
+zig-linux-x86_64-0.13.0/
 
-# Logs
-*.log
+# Binary data files
+*.bin
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-```
+# Generated files
+point.zig
+zig.tar
