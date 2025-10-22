@@ -1,41 +1,25 @@
-```
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+# CSS files
+rotate-animation.css
 
-# Python
+# Compiled and build artifacts
+*.pyc
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+venv/
+node_modules/
+#Logs and temp files
 *.log
-*.pot
-*.pyc
-*.pyo
-*.pyd
-*.so
-.Cython/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Environment
+*.tmp
+*.swp
+#Environment
 .env
 .env.local
-.env.*
-!.env.example
-```
+.env.
+#Editors
+.vscode/
+.idea/
