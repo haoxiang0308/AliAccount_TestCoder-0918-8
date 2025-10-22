@@ -1,18 +1,1 @@
-```
-# Puppet-related compiled files
-*.pp_compiled
-*.pp~
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+5ef0c1a7e384df3f.sh
