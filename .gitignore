@@ -1,4 +1,24 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+# Dart packages
+.dart_tool/
+pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
