@@ -1,29 +1,27 @@
-```
-# Ruby specific
-*.rb~
-
-# Editor/IDE files
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+#Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
+#Environment
 .env
 .env.local
-*.env.*
-
-# Dependencies
-vendor/bundle/
-.bundle/
-
-# Coverage
-coverage/
-*.cov
-
-# System files
-.DS_Store
-Thumbs.db
-```
+.env.
+#Editors
+.vscode/
+.idea/
