@@ -1,0 +1,21 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        state: restarted
+      notify: 
+        - wait for service
+
+    - name: Reload systemd daemon
+      systemd:
+        daemon_reload: yes
+
+  handlers:
+    - name: wait for service
+      wait_for:
+        path: /var/run/{{ service_name | default('apache2') }}.pid
+        timeout: 30
