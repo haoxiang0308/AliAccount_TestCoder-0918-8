@@ -1,15 +1,9 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Configuration files
+*.ini
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+*.swp
 ```
