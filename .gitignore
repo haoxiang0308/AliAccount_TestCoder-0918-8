@@ -1,27 +1,3 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
 
-# Dependencies
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Generated files
-random_numbers_*.f90
 ```
