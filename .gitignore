@@ -1,1 +1,28 @@
-(ansible_copy_random_name.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```plaintext
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log.*
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# Original rules preserved
+*.log
+```
