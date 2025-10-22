@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -47,9 +43,11 @@ build/
 target/
 .gradle/
 
-# Editors and IDE
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 *.log
 *.tmp
 
@@ -58,11 +56,11 @@ target/
 .env.local
 .env.*
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and test output
+# Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
+
+# System files
+.DS_Store
+Thumbs.db
