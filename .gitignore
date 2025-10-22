@@ -1,17 +1,43 @@
-# Compiled and build artifacts
-*.pyc
-*.class
+# OCaml source files
+*.ml
+*.mli
+
+# Compiled bytecode
+*.cmo
+*.cmi
+*.cmx
 *.o
-*.obj
-*.exe
-*.dll
-*.so
 *.a
-*.out
+
+# Build directories
+_build/
+*.byte
+*.native
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -34,33 +60,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Editors and IDE
-.vscode/
-.idea/
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
