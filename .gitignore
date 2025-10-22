@@ -1,36 +1,24 @@
-```
-# TypeScript/JavaScript build artifacts
-*.js.map
-*.tsbuildinfo
+```gitignore
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 dist/
 build/
-lib/
-out/
-.nyc_output/
-coverage/
-
-# Dependencies
+#Dependencies
+.venv/
+venv/
 node_modules/
-
-# Environment
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+#Environment
 .env
 .env.local
-.env.*
-
-# Editors
+.env.
+#Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# System
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.temp
 ```
