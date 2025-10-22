@@ -1,62 +1,28 @@
-```
+```plaintext
 # Compiled and build artifacts
 *.pyc
-__pycache__/
-*.class
+pycache/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
+dist/
+build/
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-*.env.*
-
+venv/
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
+*.swo
+*.log.*
+# Environment
+.env
+.env.local
+.env.*
 # Editors
 .vscode/
 .idea/
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+# Original rules preserved
 *.log
-.git/modules/
-*.sublime-workspace
-
-# System files
-.DS_Store
-Thumbs.db
 ```
