@@ -8,6 +8,10 @@
 *.so
 *.a
 *.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -30,14 +34,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.log
-*.tmp
-*.swp
-*.swo
-*.env
-*.env.*
-.env
-.env.local
 #Dependencies
 node_modules/
 venv/
@@ -49,13 +45,19 @@ build/
 .pytest_cache/
 target/
 .gradle/
+julia-*/
+zig*/
 #Editors and IDEs
 .vscode/
 .idea/
-#System files
-.DS_Store
-Thumbs.db
-#Coverage
+#Environment files
+.env
+.env.local
+.env.*
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
+#System files
+.DS_Store
+Thumbs.db
