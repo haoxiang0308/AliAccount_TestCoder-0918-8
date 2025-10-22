@@ -1,1 +1,14 @@
-(variable_string.hcl is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+# Temporary and config files
+temp_filename.txt
+*.tmp
+*.swp
+
+# Lua-related
+*.lua~
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
