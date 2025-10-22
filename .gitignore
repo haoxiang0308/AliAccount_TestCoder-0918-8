@@ -1,41 +1,65 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-**/target/
-Cargo.lock
-
-# Logs and temp files
+# LaTeX files
+*.aux
 *.log
+*.lot
+*.lof
+*.toc
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.dvi
+*.ps
+*.pdf
+# Editor backups
+*~
+# Temporary files
 *.tmp
-*.swp
-
-# Environment
+*.temp
+# Generated files
+*.synctex.gz.gz
+*.fls
+*.fdb_latexmk
+# Log files
+*.log
+# Auxiliary files
+*.aux
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.out
+*.log
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+# Cache files
+.cache/
+# Build directories
+_build/
+build/
+dist/
+# Environment files
 .env
 .env.local
 .env.*
-
-# Editors
+# IDE files
 .vscode/
 .idea/
-__pycache__/
-*.pyc
-*.pyo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compression
+# System files
+.DS_Store
+Thumbs.db
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -58,4 +82,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
