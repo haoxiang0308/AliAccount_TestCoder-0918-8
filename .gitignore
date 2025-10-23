@@ -1,53 +1,15 @@
-```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
+#Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.so
-*.dll
 *.exe
-
-# Dependencies
-.gradle/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
 *.zip
 *.gz
 *.tar
@@ -70,4 +32,47 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.julia/
+julia-*/
+zig*/
+.gradle/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.backup
+*.save
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+.coverage*
+
+#System files
+.DS_Store
+Thumbs.db
