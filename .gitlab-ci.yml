@@ -1,0 +1,19 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Test job definition
+test_job:
+  stage: test
+  image: node:latest
+  before_script:
+    - npm install
+  script:
+    - npm test
+  artifacts:
+    reports:
+      junit: test-results.xml
+    expire_in: 1 week
+  only:
+    - main
+    - merge_requests
