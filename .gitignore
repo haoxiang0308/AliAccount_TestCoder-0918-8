@@ -1,23 +1,67 @@
-```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-*~
-```
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+.env.local
+.env.*
+.julia/
+.julia-*
+.jl/
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-Wait, let me reconsider. The added files are just `.m` files (MATLAB files), which are source code files. These should not be ignored. Looking at the rules again - if the change list contains only source files like `.m`, `.py`, `.js`, etc., and no build artifacts, dependencies, or temp files, then the output should be empty.
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-Since only `.m` files were added (which are source code), no .gitignore rules are needed.
-
-```  
-```
+# System files
+.DS_Store
+Thumbs.db
