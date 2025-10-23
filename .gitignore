@@ -1,86 +1,17 @@
-```
-# Compiled and build artifacts
+#Compiled and build artifacts
+*.pyc
 *.class
-*.jar
-*.war
-*.ear
-*.groovy.class
-
-# Dependencies
-.gradle/
-build/
-target/
-
-# Logs and temp files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
 *.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific (if Python project detected)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-.eggs/
-dist/
-*.egg
-build/
-*.spec
-
-# JavaScript/Node specific (if JS project detected)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dist/
-build/
-*.min.js
-*.min.css
-
-# Java specific (if Java project detected)
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-!*.gradle
-out/
-
-# C/C++ specific (if C/C++ project detected)
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
-*.swp
-*.swo
-
-# Compression files
 *.zip
 *.gz
 *.tar
@@ -103,27 +34,25 @@ out/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.nyc_output/
-coverage/
-
-# Virtual environments
+#Dependencies
+node_modules/
 venv/
 .venv/
-env/
-.env/
-pyenv/
-.Python
-
-# IDE specific
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+#Editors and IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-```
+#Environment files
+.env
+.env.local
+.env.*
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
