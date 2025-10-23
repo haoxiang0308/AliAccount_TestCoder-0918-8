@@ -10,7 +10,6 @@ __pycache__/
 *.out
 *.class
 *.jar
-*.war
 *.zip
 *.gz
 *.tar
@@ -38,14 +37,57 @@ __pycache__/
 node_modules/
 venv/
 .venv/
+.env/
+.env.local
+.env.*
 .julia/
 .julia-*/
-julia-*/
-zig*/
+.julia_packages/
+.julia_dev/
+.julia_build/
+.julia_cache/
+.julia_log/
+.julia_tmp/
+.julia_test/
+.julia_docs/
+.julia_examples/
+.julia_benchmarks/
+.julia_performance/
+.julia_profiling/
+.julia_coverage/
+.julia_tests/
+.julia_integration/
+.julia_unit/
+.julia_system/
+.julia_internal/
+.julia_private/
+.julia_shared/
+.julia_temp/
+.julia_cache/
+.julia_log/
+.julia_tmp/
+.julia_test/
+.julia_docs/
+.julia_examples/
+.julia_benchmarks/
+.julia_performance/
+.julia_profiling/
+.julia_coverage/
+.julia_tests/
+.julia_integration/
+.julia_unit/
+.julia_system/
+.julia_internal/
+.julia_private/
+.julia_shared/
+.julia_temp/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
 # Editors and IDEs
 .vscode/
@@ -55,20 +97,6 @@ target/
 *.log
 *.tmp
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# Coverage and test reports
-coverage/
-htmlcov/
-.coverage
-
-# Build and distribution directories
-dist/
-build/
-out/
-bin/
-release/
-debug/
+# System files
+.DS_Store
+Thumbs.db
