@@ -1,0 +1,30 @@
+# Application Configuration
+title = "My Application Config"
+
+[database]
+host = "localhost"
+port = 5432
+username = "app_user"
+password = "secure_password"
+database_name = "myapp_db"
+ssl_enabled = true
+
+[server]
+host = "0.0.0.0"
+port = 8080
+environment = "development"
+debug = true
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+max_connections = 100
+timeout_seconds = 30
+
+[authentication]
+jwt_secret = "your_jwt_secret_here"
+token_expiry_hours = 24
