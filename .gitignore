@@ -1,19 +1,69 @@
-```
-# VBA/Basic build artifacts and temp files
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
 *.obj
-*.tlb
-*.vbw
-*.vba~
-*.bas~
-
-# Editor/IDE files
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.log
 *.tmp
 *.swp
 *.swo
-*.log
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Backup files
-*~
-.#*
-.~*
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.target/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
