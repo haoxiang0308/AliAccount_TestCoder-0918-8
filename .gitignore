@@ -1,65 +1,17 @@
-# LaTeX files
-*.aux
-*.log
-*.lot
-*.lof
-*.toc
-*.bbl
-*.blg
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.nav
-*.snm
-*.vrb
-*.dvi
-*.ps
-*.pdf
-# Editor backups
-*~
-# Temporary files
+*.log
 *.tmp
-*.temp
-# Generated files
-*.synctex.gz.gz
-*.fls
-*.fdb_latexmk
-# Log files
-*.log
-# Auxiliary files
-*.aux
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.out
-*.log
-*.synctex.gz
-*.nav
-*.snm
-*.vrb
-# Cache files
-.cache/
-# Build directories
-_build/
-build/
-dist/
-# Environment files
-.env
-.env.local
-.env.*
-# IDE files
-.vscode/
-.idea/
-# System files
-.DS_Store
-Thumbs.db
-# Compressed files
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -82,3 +34,33 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
