@@ -1,60 +1,13 @@
-```
-# Binaries
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dll
 *.exe
-*.out
-
-# Dependencies
-vendor/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build artifacts
-build/
-dist/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
+*.dll
 *.so
-*.egg-info/
-.eggs/
-
-# Go specific
 *.a
-*.test
-*.prof
-cover.out
-go.sum
-
-# Compressed files
+*.out
 *.zip
 *.gz
 *.tar
@@ -77,4 +30,35 @@ go.sum
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
