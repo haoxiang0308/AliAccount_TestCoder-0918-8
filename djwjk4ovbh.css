@@ -1,0 +1,49 @@
+/* Rotation Animation */
+.rotate-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotateAnimation 2s linear infinite;
+}
+
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Additional styling for better visual effect */
+.rotate-element {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+}
+
+/* Alternative rotation animation with different timing */
+.rotate-slow {
+  animation: rotateAnimation 4s linear infinite;
+}
+
+.rotate-fast {
+  animation: rotateAnimation 0.5s linear infinite;
+}
+
+/* Rotation with scale effect */
+.rotate-scale {
+  animation: rotateScaleAnimation 2s ease-in-out infinite;
+}
+
+@keyframes rotateScaleAnimation {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
