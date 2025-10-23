@@ -1,0 +1,1 @@
+/* Rotation Animation */\n\n@keyframes rotate {\n  from {\n    transform: rotate(0deg);\n  }\n  to {\n    transform: rotate(360deg);\n  }\n}\n\n.rotating-element {\n  animation: rotate 2s linear infinite;\n}
