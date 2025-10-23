@@ -1,16 +1,16 @@
-// Замыкание для фильтрации списка
-def filterClosure = { list ->
-    return list.findAll { element ->
-        // Пример условия: фильтрация элементов больше 5
-        element > 5
-    }
+// Замыкание Groovy для фильтрации списка
+def filterClosure = { list, condition ->
+    return list.findAll(condition)
 }
 
-// Пример использования
-def numbers = [1, 3, 7, 8, 2, 9, 4, 10]
-def filteredNumbers = filterClosure(numbers)
-println "Оригинальный список: ${numbers}"
-println "Отфильтрованный список (элементы > 5): ${filteredNumbers}"
+// Пример использования:
+def numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+def evenNumbers = filterClosure(numbers) { it % 2 == 0 }
+println "Четные числа: ${evenNumbers}"
 
-// Возвращаем замыкание для возможного повторного использования
+def strings = ["apple", "banana", "cherry", "date", "elderberry"]
+def longStrings = filterClosure(strings) { it.length() > 5 }
+println "Строки длинее 5 символов: ${longStrings}"
+
+// Возврат замыкания для возможного повторного использования
 return filterClosure
