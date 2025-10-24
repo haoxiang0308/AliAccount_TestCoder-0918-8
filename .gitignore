@@ -1,19 +1,19 @@
 ```
-# Temporary shell scripts
-*.sh.swp
-*.sh~
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.log
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
