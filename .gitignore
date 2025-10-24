@@ -1,4 +1,6 @@
 ```
-# Serverless deployment files
-serverless_*.yml
+# Compiled and build artifacts
+*.ex
+compile_info_*.ex
+print_compile_info.ex
 ```
