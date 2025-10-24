@@ -1,70 +1,17 @@
-#Compiled and build artifacts
-*.pyc
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.war
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```yaml
+---
+- name: Restart Service
+  hosts: all
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name }}"
+        state: restarted
+      notify: 
+        - check service status
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-julia-*/
-zig*/
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-#System files
-.DS_Store
-Thumbs.db
+  handlers:
+    - name: check service status
+      debug:
+        msg: "Service {{ service_name }} has been restarted successfully"
+```
