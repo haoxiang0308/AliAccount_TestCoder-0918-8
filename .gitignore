@@ -1,19 +1,19 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Dart tools and build artifacts
+.dart_tool/
+build/
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+*.output.map
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+pubspec.lock
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -23,21 +23,10 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-
-# Distribution and build
-dist/
-build/
-target/
-.gradle/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
