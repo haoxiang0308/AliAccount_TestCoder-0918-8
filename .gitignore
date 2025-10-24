@@ -1,24 +1,30 @@
-# Dart packages
-.dart_tool/
-pubspec.lock
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# IDE
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
-
-# Operating system
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
+*.tmp
 
 # Logs
 *.log
 
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Environment
-.env
-.env.local
-.env.*
+# Build artifacts
+dist/
+build/
+target/
+```
