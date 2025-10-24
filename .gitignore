@@ -1,28 +1,46 @@
 ```
-# Shell script backups and temporary files
-*.sh.bak
-*.sh~
-*~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.whl
+*.egg
+
+# Python
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
+nosetests.xml
 ```
