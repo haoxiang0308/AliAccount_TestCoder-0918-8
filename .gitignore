@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored based on the provided file changes. The added file '7za6S7cTtQ.kt' appears to be a Kotlin source file, which should be tracked in version control.
