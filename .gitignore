@@ -1,22 +1,4 @@
 ```
 # Compiled and build artifacts
-*.groovy.class
-*.class
-
-# Dependencies
-.gradle/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.pp
 ```
