@@ -1,22 +1,8 @@
 ```
-# Compiled and build artifacts
-*.cr
-
-# Logs and temp files
+# Log files
 *.log
-*.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Temporary parser files
+parser_*.pl
+log_parser_template.pl
 ```
