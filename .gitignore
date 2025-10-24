@@ -1,8 +1,1 @@
-```
-# Temp files
-*.tmp
-temp_*
-
-# Logs
-*.log
-```
+Nothing needs to be added to .gitignore for this change list. The added file `user-profile-cn7q8nd1oaz1.ts` is a TypeScript source file which should be tracked in version control.
