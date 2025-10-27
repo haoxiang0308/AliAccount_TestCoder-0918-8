@@ -1,51 +1,58 @@
 ```
-# Compiled and build artifacts
+# Zig installation directory
+zig-install/
+
+# Dependencies and build artifacts
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+.env
+.env.local
+.env.*
+
+# Compiled files
 *.pyc
 __pycache__/
 *.o
 *.obj
-dist/
-build/
-target/
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+# Build directories
+dist/
+build/
+target/
+**/target/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.log
 
 # Python specific
-.mypy_cache/
-.pytest_cache/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+**/env/
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
 
 # Compressed files
 *.zip
@@ -70,4 +77,27 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# MyPy cache
+.mypy_cache/
+**/.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+**/.pytest_cache/
+
+# Gradle
+.gradle/
+**/.gradle/
+
+# Julia
+julia-*/
+**/julia-*/
+
+# Zig specific build artifacts
+zig-cache/
+**/zig-cache/
+zig-out/
+**/zig-out/
+
 ```
