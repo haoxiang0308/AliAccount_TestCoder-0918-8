@@ -1,29 +1,11 @@
 ```
-# Thrift generated files
-*.thrift.gy
-*.thrift.py
-*.thrift.js
-*.thrift.java
-*.thrift.go
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.cpp
-*.thrift.d
-*.thrift.dart
-*.thrift.delphi
-*.thrift.erl
-*.thrift.haxe
-*.thrift.js
-*.thrift.json
-*.thrift.lua
-*.thrift.ocaml
-*.thrift.perl
-*.thrift.php
-*.thrift.py
-*.thrift.rb
-*.thrift.st
-*.thrift.wsdl
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*~
+
+# Process or temporary script files
+*.1761594815.*
 ```
