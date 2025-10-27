@@ -1,1 +1,13 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single HTML file being added, which is a source file that should be tracked.
+```
+# Assembly files - compiled artifacts
+*.asm
+
+# Temporary and build files
+*.tmp
+*.o
+*.obj
+*.out
+
+# Logs
+*.log
+```
