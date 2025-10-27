@@ -1,56 +1,25 @@
-```
-# Compiled files
-*.class
+# Examples 1:
 
-# Dependencies
-__pycache__/
+# Example 2 (Project with artifacts):
+#Compiled and build artifacts
 *.pyc
-*.pyo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
+__pycache__/
 *.o
 *.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-
-# Node.js specific
+dist/
+build/
+#Dependencies
+.venv/
+venv/
 node_modules/
-
-# Java specific
-*.class
-```
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+#Environment
+.env
+.env.local
+.env.*
+#Editors
+.vscode/
+.idea/
