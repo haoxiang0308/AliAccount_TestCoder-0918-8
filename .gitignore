@@ -1,3 +1,4 @@
-(person_of17o4cy.rb is a source file, so no ignores needed)
-
-(empty — output nothing)
+```
+# Compiled and build artifacts
+*.fs
+```
