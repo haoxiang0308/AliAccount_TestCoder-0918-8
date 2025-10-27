@@ -1,4 +1,1 @@
-```
-node_modules/
-*.log
-```
+Nothing to output - the added files are PowerShell scripts (.ps1) which are source code files and should not be ignored.
