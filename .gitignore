@@ -1,0 +1,23 @@
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+.#*
+.*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
