@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single HTML file being added, which is a source file that should be tracked.
