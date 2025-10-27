@@ -1,29 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(greeting_widget_12345.dart is a source file, no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+(empty — output nothing)
