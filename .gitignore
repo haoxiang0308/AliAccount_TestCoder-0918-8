@@ -1,11 +1,8 @@
 ```
-# Compiled and build artifacts
-*.php~
+# GraphQL schema files are source code - don't ignore them
+# f32lLQ7CJs.graphql
+# schema.graphql
 
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# No build artifacts, dependencies, or temp files detected in changes
+# Only GraphQL schema files were added, which are source code
 ```
