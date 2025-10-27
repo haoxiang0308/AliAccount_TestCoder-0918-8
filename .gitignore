@@ -1,5 +1,7 @@
-(button-style-8472.css is a source file, so no ignores needed)
-
-```css
-
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_program
 ```
