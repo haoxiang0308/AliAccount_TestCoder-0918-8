@@ -1,0 +1,32 @@
+```gitignore
+# PowerShell related
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider. The added files are just PowerShell scripts (.ps1 files), which are source code files and should not be ignored. The current .gitignore is empty, and there are no build artifacts, dependency directories, or temporary files in the change list that would require ignoring.
+
+(empty — output nothing)
