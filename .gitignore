@@ -1,29 +1,32 @@
 ```
-# Erlang/OTP build artifacts
-*.beam
-*.app
-ebin/
-*.plt
-.erlang.cookie
-
-# Dependencies
-rebar3/
-_rebuild/
-_build/
-
-# Logs and temp files
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
+# Simulation and synthesis outputs
+sim/
+syn/
+*.bin
+*.hex
+*.mif
+*.mem
 
-# Editors
+# Tools and editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Environment and temp files
+.env
+.env.local
+*.env.*
+
+# Coverage and test outputs
+coverage/
+htmlcov/
+*.gcda
+*.gcno
 ```
