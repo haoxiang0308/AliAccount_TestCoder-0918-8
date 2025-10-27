@@ -1,19 +1,23 @@
 ```
-# PHP-related ignores
-*.php~
-*.php.bak
-*.php.swp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# General temp files
-*.tmp
-*.bak
-*.swp
+# Dependencies
+.venv/
+venv/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
