@@ -1,29 +1,38 @@
 ```
-# Thrift generated files
-*.thrift.gy
-*.thrift.py
-*.thrift.js
-*.thrift.java
-*.thrift.go
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.cpp
-*.thrift.d
-*.thrift.dart
-*.thrift.delphi
-*.thrift.erl
-*.thrift.haxe
-*.thrift.js
-*.thrift.json
-*.thrift.lua
-*.thrift.ocaml
-*.thrift.perl
-*.thrift.php
-*.thrift.py
-*.thrift.rb
-*.thrift.st
-*.thrift.wsdl
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+*.min.js
+*.bundle.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.nyc_output/
+*.lcov
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
