@@ -1,4 +1,26 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.ilk
+*.idb
+*_i.c
+*_p.c
+*.tlb
+*.tlh
+*.tmp
+*~
+*.tmp
+*.log
+*.vspscc
+*.vssscc
+.SCC/
+.svn/
+ CVS/
 ```
