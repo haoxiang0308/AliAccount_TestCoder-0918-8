@@ -1,24 +1,5 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g
-*.thrift.cpp
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.go
-*.thrift.c
-*.thrift.cs
-*.thrift.perl
-*.thrift.d
-*.thrift.lua
-*.thrift.erl
-*.thrift.st
-*.thrift.rs
-*.thrift.swift
-*.thrift.ts
-*.thrift
+# Configuration files
+*.yml
+*.yaml
 ```
