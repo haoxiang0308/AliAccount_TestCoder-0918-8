@@ -1,25 +1,29 @@
-# Examples 1:
-
-# Example 2 (Project with artifacts):
-#Compiled and build artifacts
-*.pyc
-__pycache__/
+```
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
 *.o
 *.obj
-dist/
-build/
-#Dependencies
-.venv/
-venv/
-node_modules/
-#Logs and temp files
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-#Environment
-.env
-.env.local
-.env.*
-#Editors
+
+# Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
