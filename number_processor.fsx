@@ -1,0 +1,27 @@
+open System
+open System.IO
+
+// Function to process a list of numbers
+let processNumbers numbers =
+    numbers
+    |> List.map (fun x -> x * x)  // Square each number as an example processing
+    |> List.filter (fun x -> x > 10)  // Keep only numbers greater than 10
+
+// Create a random filename
+let random = Random()
+let randomFileName = sprintf "processed_numbers_%d.txt" (random.Next(10000, 99999))
+
+// Sample list of numbers to process
+let originalNumbers = [1; 2; 3; 4; 5; 6; 7; 8; 9; 10]
+
+// Process the numbers
+let processedNumbers = processNumbers originalNumbers
+
+// Display the results
+printfn "Original numbers: %A" originalNumbers
+printfn "Processed numbers: %A" processedNumbers
+
+// Save the processed numbers to a file with random name
+File.WriteAllText(randomFileName, sprintf "Original: %A\nProcessed: %A" originalNumbers processedNumbers)
+
+printfn "Results saved to file: %s" randomFileName
