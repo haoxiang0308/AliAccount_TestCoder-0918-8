@@ -1,10 +1,17 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.solc
+*.abi
+*.bin
+*.json
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -15,7 +22,48 @@
 .vscode/
 .idea/
 
-# Backup files
-*~
-\#*\#
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.noserc
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+
+# Solidity
+.solc/
+.solium/
+.solhint.json
+coverage/
 ```
+
+Wait, let me reconsider - the added files are just `.sol` files which are source code. No build artifacts, dependencies, or temp files are shown in the changes. Following rule #6:
+
+(empty)
