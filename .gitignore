@@ -1,19 +1,9 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.pl~
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
+# Logs and temp files
+*.tmp
 *.log
 
 # Environment
@@ -21,36 +11,11 @@ __pycache__/
 .env.local
 *.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-
-# Node.js specific
-node_modules/
-
-# Java specific
-*.class
+# Backup files
+*~
+\#*\#
 ```
