@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored based on the provided file changes, as they only include source code files (.ex, .md) without any build artifacts, dependencies, or temporary files.
