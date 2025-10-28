@@ -1,1 +1,7 @@
-(empty)
+```
+# Environment and config files
+.env
+.env.local
+.env.*
+server-config-*.json
+```
