@@ -1,72 +1,13 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.fsxproj
-*.fsproj
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-.paket/
-packages/
+*.cr
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-*.swo
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Build outputs
-dist/
-build/
-target/
-bin/
-obj/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-.installed.cfg
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.egg-info/
-.eggs/
-
-# F# specific
-*.nupkg
-*.snupkg
-paket-files/
-.fake/
-fake.exe
 ```
