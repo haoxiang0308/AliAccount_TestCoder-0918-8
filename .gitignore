@@ -1,17 +1,1 @@
-```
-# PowerShell/Windows artifacts
-*.ps1
-*.psm1
-*.psd1
-*.tmp
-*.temp
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(user_0cad0931.ts)
