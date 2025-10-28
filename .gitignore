@@ -1,5 +1,27 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.jl.bak
+*.swp
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Original rules preserved
+*.log
 ```
