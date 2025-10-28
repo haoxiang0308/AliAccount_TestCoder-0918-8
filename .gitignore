@@ -1,23 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(person_class_7f3a9b.rb is a source file, so no .gitignore rules needed)
 
-# Dependencies
-vendor/bundle/
-.bundle/
+```ruby
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
