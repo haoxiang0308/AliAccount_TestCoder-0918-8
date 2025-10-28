@@ -1,4 +1,1 @@
-```
-# SQL query files - if generated or temporary
-*.sql
-```
+Nothing to output - the added file 'person.rb' is a source code file and should not be ignored.
