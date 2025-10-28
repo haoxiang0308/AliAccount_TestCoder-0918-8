@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The only added file is `LoginForm.vue`, which is a source code file and should not be ignored.
+```
+# PowerShell/Windows specific
+*.ps1~
+*.psd1~
+*.psm1~
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
