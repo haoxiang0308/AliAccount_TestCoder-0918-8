@@ -1,5 +1,32 @@
 ```
-# Puppet related
-*.pp.bak
-*.pp~
+# SQL query files
+*.sql
+
+# Local environment files
+.env.local
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
