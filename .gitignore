@@ -1,12 +1,18 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
+*.o
+*.obj
+dist/
+build/
+target/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
@@ -14,7 +20,12 @@ venv/
 .venv/
 .env
 .env.local
-*.env.*
+.env.*
+.julia/
+zig*/
+.dart_tool/
+.pub/
+build/
 
 # Logs and temp files
 *.log
@@ -25,23 +36,118 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
-# Build directories
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Node.js specific
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+node_modules/
 dist/
 build/
-target/
-.gradle/
+.nyc_output
+coverage/
+*.lcov
+.nyc_output/
+coverage/
 
-# Compressed files
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+.apt_generated/
+.target/
+!.factorypath
+*.factorypath
+!*.java
+
+# C/C++ specific
+*.o
+*.obj
+*.so
+*.a
+*.exe
+*.dll
+*.dylib
+*.ncb
+*.sdf
+*.suo
+*.ilk
+*.idb
+*.eappbin
+.pdb
+.ipch
+.obj/
+bin/
+Gen/
+*.VC.db
+*.VC.VC.opendb
+
+# Go specific
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.dylib
+*.test
+*.prof
+vendor/
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.config/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Rust specific
+target/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+
+# Compression files
 *.zip
 *.gz
 *.tar
@@ -64,4 +170,13 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Image files (do not ignore)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
+
 ```
