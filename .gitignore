@@ -1,1 +1,17 @@
-Nothing should be ignored - all added files are Ruby source code files (.rb) which are legitimate source files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
