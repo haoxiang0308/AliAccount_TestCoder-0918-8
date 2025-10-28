@@ -1,32 +1,46 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Simulation and synthesis outputs
-sim/
-syn/
-*.bin
-*.hex
-*.mif
-*.mem
+# Environment
+.env
+.env.local
+*.env.*
 
-# Tools and editors
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment and temp files
-.env
-.env.local
-*.env.*
-
-# Coverage and test outputs
+# Coverage
+.coverage
 coverage/
 htmlcov/
-*.gcda
-*.gcno
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
 ```
