@@ -1,1 +1,21 @@
-Nothing should be ignored since the added files are VBA source files (.bas) which are source code files and should be tracked in version control.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Random temporary file from change list
+98pyju8c92lgl5iwmgydb.json
+```
