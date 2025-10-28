@@ -1,1 +1,8 @@
-Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
+```
+# Elixir compiled files
+*.beam
+
+# Temporary compile info files
+compile_info_*.ex
+detailed_compile_info_*.ex
+```
