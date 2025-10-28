@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The only added file is a source code file (.scala) which should not be ignored.
+```
+# Terraform files
+*.tf
+```
