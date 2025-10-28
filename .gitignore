@@ -1,5 +1,3 @@
-```
-# Compiled and build artifacts
-*.cr
-```
-crystal.deb
+Nothing should be ignored in this case, as only a single source file (`greeting_module.ex`) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+
+Output: (empty - no content)
