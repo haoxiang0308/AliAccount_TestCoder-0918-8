@@ -1,25 +1,21 @@
 ```
-# PowerShell/Windows specific
-*.ps1~
-*.psd1~
-*.psm1~
-*~
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
 
-# Logs and temp files
-*.log
+# Cache and temp files
 *.tmp
-*.swp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+.env.*
 ```
