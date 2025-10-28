@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes. The added file 'qxneGpFrjI.html' is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
