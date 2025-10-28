@@ -1,1 +1,1 @@
-Nothing to output - the added files are PowerShell scripts (.ps1) which are source code files and should not be ignored.
+Nothing should be ignored since the added files are SQL query files (source code), which are not build artifacts, dependencies, or temporary files.
