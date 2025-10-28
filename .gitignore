@@ -1,27 +1,4 @@
 ```
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Test files
-*.test.js
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
 *.tmp
-
-# Build artifacts
-dist/
-build/
-*.js
+tmp.*
 ```
