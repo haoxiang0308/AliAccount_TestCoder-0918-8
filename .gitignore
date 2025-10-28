@@ -1,1 +1,1 @@
-Nothing to ignore - the added file 'hello.asm' is a source code file that should be tracked in version control.
+Nothing to output - the added file 'greetings_from_nim.nim' is a source code file and should not be ignored.
