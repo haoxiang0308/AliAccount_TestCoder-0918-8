@@ -1,28 +1,43 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.hi
-*.chi
-*.chs
+*.out
 
 # Dependencies
-.cabal-sandbox/
-.cabal/
-dist/
-dist-newstyle/
-.stack-work/
+.venv/
+venv/
+pip-wheel-metadata/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.PyCharmCache
+.pytest_cache/
+.mypy_cache/
 ```
