@@ -1,4 +1,17 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
