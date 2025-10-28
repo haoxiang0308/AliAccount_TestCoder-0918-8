@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'CyQ3rXZG.f90' appears to be a source code file (Fortran source file) which should not be ignored.
+```
+# Generated from file changes
+*.thrift
+```
