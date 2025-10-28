@@ -1,11 +1,28 @@
 ```
-# Temporary files
-*.tmp
-*.temp
+# HTML files (if generated/compressed)
+*.html
 
-# Backup files
-*~
-
-# Process or temporary script files
-*.1761594815.*
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
