@@ -1,3 +1,12 @@
 ```
-*.json
+# PHP files
+*.php
+
+# If this is a PHP project with common artifacts, add:
+vendor/
+composer.lock
+*.log
+.env
+.env.local
+.php_cs.cache
 ```
