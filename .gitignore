@@ -1,1 +1,41 @@
-Nothing should be ignored based on the provided file changes. The only added file is `CounterButton.vue`, which is a source code file and should not be ignored.
+```fsharp
+# Compiled and build artifacts
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.opt
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.class
+
+# Dependencies
+paket-files/
+packages/
+bin/
+obj/
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build directories
+build/
+dist/
+target/
+_output/
+```
