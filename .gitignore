@@ -1,0 +1,9 @@
+```
+# Configuration and compose files
+*.yml
+*.yaml
+
+# Docker
+docker-compose*.yml
+!.gitignore
+```
