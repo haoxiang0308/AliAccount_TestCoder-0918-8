@@ -1,4 +1,34 @@
 ```
-# Generated from file changes
-*.thrift
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Erlang/OTP
+.eunit/
+.rebar3/
+_*
+ebin/
+include/
+priv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
