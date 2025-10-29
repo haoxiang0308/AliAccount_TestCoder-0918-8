@@ -1,23 +1,10 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Log files
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Backup files
-*~
-.#*
-.*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Tests
+.pytest_cache/
 ```
