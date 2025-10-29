@@ -1,24 +1,39 @@
-```
+```kotlin
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.exe
-*.out
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_builtins
+*.meta.js
+*.js.map
 
 # Dependencies
+.gradle/
 build/
+target/
+out/
 dist/
+lib/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+*.temp
+*.cache
 
-# Editors
-.vscode/
-.idea/
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
