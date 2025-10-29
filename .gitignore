@@ -1,8 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-build/
-test_runner
-MakefileCppProject
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
 ```
