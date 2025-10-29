@@ -1,3 +1,27 @@
-(person_of17o4cy.rb is a source file, so no ignores needed)
+```
+# Configuration files
+*.yml
+*.yaml
 
-(empty — output nothing)
+# Ansible specific
+*.retry
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
