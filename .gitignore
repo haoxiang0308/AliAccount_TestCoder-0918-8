@@ -1,13 +1,4 @@
 ```
-# Assembly files - compiled artifacts
-*.asm
-
-# Temporary and build files
-*.tmp
-*.o
-*.obj
-*.out
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.r
 ```
