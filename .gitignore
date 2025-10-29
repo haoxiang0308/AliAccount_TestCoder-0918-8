@@ -1,92 +1,51 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
+# VBA files
+*.vba
 
-# Compiled files
-*.csproj.user
-*.sln.docstates
-*.user
-*.userosscache
-*.suo
-*.pdb
-*.ilk
-*.obj
+# Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.exe
 *.dll
 *.so
-*.dylib
-*.class
-*.pyc
-*.pyo
-*.nib
-*.cache
-
-# Build directories
-bin/
-obj/
-out/
-target/
-build/
-dist/
-release/
-debug/
+*.a
+*.obj
+*.out
 
 # Dependencies
 node_modules/
-vendor/
-packages/
-lib/
-deps/
-.npm/
-.yarn/
-.pip/
-.venv/
 venv/
-env/
-.env/
-.venv*/
-venv*/
-env*/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs
-*.log
-.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
-
-# Editor files
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
-.vs/
-*.sublime-project
-*.sublime-workspace
-.vscode-test/
+*.tmp
 
-# Environment variables
+# System files
+.DS_Store
+Thumbs.db
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# Coverage reports
+# Logs
+*.log
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-*.coverage
 
 # Compressed files
 *.zip
@@ -111,7 +70,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Temporary files from the change list
-tmp.XVXze9ePZU.cs
 ```
