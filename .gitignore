@@ -1,41 +1,21 @@
-```rust
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-target/
-
-# Dependencies
-Cargo.lock
-vendor/
-.cargo/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Rust-specific
-**/*.rs.bk
 ```
-
-Wait, let me reconsider. The only file added is `ownership_demo.rs`, which is a source code file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a Rust project with typical build outputs like `target/` directory.
-
-Actually, looking at the input again - only `ownership_demo.rs` was added, which is a Rust source file. There are no compiled artifacts, no `target/` directory, no dependency files like `Cargo.lock`, etc. This appears to be just a source file addition without any build artifacts.
-
-(empty - output nothing)
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.csharp
+*.thrift.swift
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+gen-*/
+```
