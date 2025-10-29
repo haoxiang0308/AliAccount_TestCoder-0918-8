@@ -1,1 +1,45 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.bas) without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.exe
+*.out
+
+# Dependencies
+*.mat
+*.fig
+*.m~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
+*~
+```
+
+Wait, looking at the file changes again - these are just `.m` files (MATLAB files) and a text file, which are source code files. No build artifacts, dependencies, or temp files in the changes.
+
+```
+
+```
