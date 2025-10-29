@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The added files (`parallel_messages.adb` and `task_parallel_1761667111.adb`) are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.fsproj
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
