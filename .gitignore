@@ -1,30 +1,58 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.mex/
+mex/
+matlab/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Distribution
 dist/
 build/
 target/
-.gradle/
+*.tar.gz
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+
+# System files
+.DS_Store
+Thumbs.db
 ```
