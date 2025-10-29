@@ -1,1 +1,6 @@
-(user_0cad0931.ts)
+```
+# Terraform files
+*.tf
+.terraform/
+.terraform.lock.hcl
+```
