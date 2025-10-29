@@ -1,41 +1,49 @@
 ```
-# Dependencies
-node_modules/
-
-# Build artifacts
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
 dist/
 build/
-*.js.map
-*.mjs.map
-*.cjs.map
-
-# Logs
+lib/
+out/
+# Dependencies
+node_modules/
+# Logs and temp files
 *.log
-
+*.tmp
 # Environment
 .env
 .env.local
-*.env.*
-
-# Editor/IDE
+.env.*
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
 # Coverage
 coverage/
 htmlcov/
-*.coverage
-
-# Package lock
-package-lock.json
-
+.coverage
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+# Java (if present)
+*.class
+*.jar
+*.war
+target/
+.gradle/
+# C/C++ (if present)
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 # Compressed files
 *.zip
 *.gz
