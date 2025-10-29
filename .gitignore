@@ -1,4 +1,4 @@
 ```
-# CI/CD
-.github/
+# No build artifacts, dependencies, or temporary files detected
+# Only source files (.json, .js) - these should not be ignored
 ```
