@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as they are only markdown files (.md) which are source/config files.
+Nothing should be ignored based on the provided file changes. The added files are Vue component source files (.vue), which are source code and should not be ignored.
