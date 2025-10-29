@@ -1,20 +1,14 @@
 ```
-# Web artifacts
-*.html
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.class
+*.pyc
+*.so
+*.dll
+*.exe
+*.a
 
 # Dependencies
 node_modules/
@@ -28,20 +22,24 @@ build/
 target/
 .gradle/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
 # System files
 .DS_Store
 Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
 
 # Coverage
 coverage/
