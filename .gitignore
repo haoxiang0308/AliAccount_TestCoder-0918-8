@@ -1,28 +1,42 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.vcd
+*.fst
+*.bin
+*.out
 *.obj
-dist/
-build/
+*.o
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+*.lib
+*.so
+*.dylib
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# Simulation and synthesis tools
+*.pb
+*.bak
+*.orig
+*.rej
+*~
+\#*\#
+.DS_Store
+Thumbs.db
 
-# Editors
-.vscode/
-.idea/
+# Project specific temp files
+*.vvp
+*.blif
+*.eblif
+*.sv
+*.vhd
+*.vhdl
 ```
