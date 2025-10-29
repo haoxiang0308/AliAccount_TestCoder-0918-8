@@ -1,17 +1,16 @@
 ```
-# PowerShell/Windows artifacts
-*.ps1
-*.psm1
-*.psd1
+# VBA specific ignores
+*.vba.bak
+*.vba~
+
+# Backup files
+*.bak
+*~
+
+# Temporary files
 *.tmp
 *.temp
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.temp
-
-# System files
-.DS_Store
-Thumbs.db
 ```
