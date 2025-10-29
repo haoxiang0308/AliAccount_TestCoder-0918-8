@@ -1,20 +1,37 @@
-```bash
-# Temporary and shell script files
-*.tmp
-*.sh~
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Backup files
-*~
-*.bak
-*.backup
+# Dependency directories
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # System files
 .DS_Store
