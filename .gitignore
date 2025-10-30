@@ -1,27 +1,5 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-.julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.jl.bak
-*.swp
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Original rules preserved
-*.log
+# GraphQL schema files are source code - don't ignore them
+# Only ignore build artifacts, dependencies, and temp files if present
+# Since only user_schema.graphql was added (a source file), keep .gitignore empty
 ```
