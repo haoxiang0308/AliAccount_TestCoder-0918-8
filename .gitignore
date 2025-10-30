@@ -1,9 +1,39 @@
-```
-.gradle/
-build/
+```gitignore
+# Image files (if they are build artifacts or temporary)
+*.png
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
-.DS_Store
-Thumbs.db
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# Python build/dist
+build/
+dist/
+*.egg
+*.egg-info/
 ```
