@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-test_job_*.yml
-```
+(recipe_git_install.rb)
