@@ -1,13 +1,12 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -23,7 +22,21 @@ vendor/
 .vscode/
 .idea/
 
-# OS generated files
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# System files
 .DS_Store
 Thumbs.db
 ```

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document id="376ka2hc" timestamp="2025-10-30T18:56:32.737888" version="1.0">
+    <header id="zndsh2a8" timestamp="2025-10-30T18:56:32.737902" version="1.0">
+        <title id="ud1oe05e" timestamp="2025-10-30T18:56:32.737907" version="1.0">Exemplo de Documento</title>
+        <author id="2xniptnw" timestamp="2025-10-30T18:56:32.737912" version="1.0">João Silva</author>
+    </header>
+    <body id="dhtzlwh6" timestamp="2025-10-30T18:56:32.737916" version="1.0">
+        <section id="k168jieb" timestamp="2025-10-30T18:56:32.737919" version="1.0">
+            <paragraph id="w0onl42p" timestamp="2025-10-30T18:56:32.737922" version="1.0">Este é um exemplo de conteúdo XML.</paragraph>
+        </section>
+        <section id="l3pzxsbt" timestamp="2025-10-30T18:56:32.737925" version="1.0">
+            <paragraph id="64rt2fbm" timestamp="2025-10-30T18:56:32.737929" version="1.0">Este documento terá atributos de metadados adicionados.</paragraph>
+        </section>
+    </body>
+</document>
