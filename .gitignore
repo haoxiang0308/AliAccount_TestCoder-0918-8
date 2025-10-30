@@ -1,26 +1,18 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.out
-
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Temporary and generated files
+*.tmp
+*.swp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Configuration files that might be generated
+*.json
 ```
