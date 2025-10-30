@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_connect_e2ff2cf70704d47d.php` appears to be a PHP source file, which should not be ignored.
+```
+# SQL query files (auto-generated)
+*_query_*.sql
+*insert_*.sql
+*user_data_*.sql
+*users_data_*.sql
+```
