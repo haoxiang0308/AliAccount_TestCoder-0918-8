@@ -1,5 +1,4 @@
-(person.rb is a source file, so no .gitignore rules needed)
-
-```ruby
-
+```
+# GraphQL files
+*.graphql
 ```
