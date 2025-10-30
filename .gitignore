@@ -1,1 +1,30 @@
-Nothing to output - the added file 'xdasbhtqha.py' is a source code file and should not be ignored.
+```
+# Terraform and infrastructure
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+```
