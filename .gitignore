@@ -1,26 +1,24 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sil
-*.bc
 *.o
-*.a
-*.dylib
-*.so
-*.dll
-*.exe
-*.out
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-Pods/
-Carthage/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
 build/
-DerivedData/
-*.xcodeproj/project.xcworkspace/
-*.xcodeproj/xcuserdata/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -36,8 +34,6 @@ DerivedData/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
