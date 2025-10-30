@@ -1,4 +1,27 @@
 ```
-# CI/CD
-.github/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.bundle/
+vendor/bundle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
