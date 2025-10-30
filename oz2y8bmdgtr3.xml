@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<documentos data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">
+    <documento id="1" data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">
+        <titulo data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">Documento 1</titulo>
+        <conteudo data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">Conteúdo do documento 1</conteudo>
+    </documento>
+    <documento id="2" data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">
+        <titulo data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">Documento 2</titulo>
+        <conteudo data_criacao="2025-01-01" autor="sistema" classificacao="interno" formato="padrao_v1" checksum="f15009e3">Conteúdo do documento 2</conteudo>
+    </documento>
+</documentos>
