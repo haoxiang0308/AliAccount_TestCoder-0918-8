@@ -1,1 +1,1 @@
-Nothing needs to be ignored since only a Rust source file (.rs) was added, which is a source code file that should be tracked in version control.
+Nothing should be ignored in this case, as the only change is adding a Julia source file (.jl), which is a source code file and should be tracked in version control.
