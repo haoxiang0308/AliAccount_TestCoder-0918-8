@@ -1,11 +1,29 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*~
+# Compiled and build artifacts
+*.fsproj
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 
-# Nim-specific
-*.nim.c
-nimcache/
-nimdbg/
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
