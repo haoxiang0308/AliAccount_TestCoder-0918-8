@@ -1,4 +1,27 @@
-```yaml
-# Config file for nginx deployment
-nginx-deployment.yaml
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.xdv
+*.run.xml
+*.bcf
+*.synctex
+*.synctex(busy)
+*.synctex.gz(busy)
 ```
