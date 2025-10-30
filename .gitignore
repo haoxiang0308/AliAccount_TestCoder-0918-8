@@ -1,0 +1,85 @@
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+.Python
+*.pyc
+__pycache__/
+*$py.class
+*$py.py
+*$py.pyc
+*$py.pyo
+*$pyc
+*$pyo
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.dist-info/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+.env.*
+!env.example
+!env.test
+.env.local
+.env.*
+!*.env.example
+!*.env.test
+.env
+.env.local
+.env.*
+!*.env.example
+!*.env.test
+```
