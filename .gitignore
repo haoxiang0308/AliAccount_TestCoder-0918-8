@@ -1,16 +1,16 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# JSON files (if they are temporary/config files)
-*.json
+# Configuration files
+*.hcl
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -28,7 +28,7 @@ build/
 target/
 .gradle/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
