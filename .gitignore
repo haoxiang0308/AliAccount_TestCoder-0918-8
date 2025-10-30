@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_5f2b8e4a.ts` is a TypeScript source file, which should be tracked in version control.
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.sqlite3
+*.sqlite3-journal
+.DS_Store
+Thumbs.db
+```
