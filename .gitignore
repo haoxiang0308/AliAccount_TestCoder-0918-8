@@ -1,8 +1,15 @@
 ```
-# Elixir compiled files
-*.beam
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Temporary compile info files
-compile_info_*.ex
-detailed_compile_info_*.ex
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
