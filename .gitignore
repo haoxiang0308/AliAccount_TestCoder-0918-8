@@ -1,12 +1,1 @@
-```
-*.pyc
-__pycache__/
-*.log
-*.tmp
-*.swp
-.env
-.env.local
-.env.*
-.vscode/
-.idea/
-```
+Nothing to output - the change list contains only a single source file (.f90) which should not be ignored.
