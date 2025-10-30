@@ -1,0 +1,22 @@
+# Arquivo de configuração gerado por template Chef
+server_name: <%= @server_name %>
+port: <%= @port %>
+database_host: <%= @database_host %>
+debug_mode: <%= @debug_mode %>
+
+# Configurações adicionais
+<% if @ssl_enabled %>
+ssl:
+  enabled: true
+  certificate: <%= @ssl_cert_path %>
+  key: <%= @ssl_key_path %>
+<% else %>
+ssl:
+  enabled: false
+<% end %>
+
+# Lista de usuários permitidos
+allowed_users:
+<% @allowed_users.each do |user| %>
+  - <%= user %>
+<% end %>

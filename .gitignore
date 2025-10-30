@@ -1,23 +1,63 @@
 ```
-# Rust build artifacts
-target/
-**/*.rs.bk
+# Configuration files
+*.conf
+*.env*
+!.env
+!.env.example
+!.env.sample
 
-# Logs and temp files
-*.log
-*.tmp
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage/
+InstalledFiles
+lib/bundler/man/
+pkg/
+rdoc/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.coverage.*
+.nox/
+
+# Build and distribution
+dist/
+build/
+*.egg
+*.egg-info/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Dependencies
-Cargo.lock
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
