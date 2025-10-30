@@ -1,4 +1,4 @@
 ```
-# Configuration files
-serverless_config_*.yml
+# HTML files with random names (likely generated/temporary)
+*_*.html
 ```
