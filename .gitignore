@@ -1,1 +1,1 @@
-Nothing should be ignored - all added files are source code (.py files) and an image (.jpg), which should not be added to .gitignore according to the rules.
+Nothing needs to be added to .gitignore for this change list. The added file `tJAc74A8ZV.f90` is a Fortran source code file, which should not be ignored.
