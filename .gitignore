@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing should be ignored based on the provided file changes. The added file 'plot_multiple_lines.m' is a source code file (MATLAB/Octave script) that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
