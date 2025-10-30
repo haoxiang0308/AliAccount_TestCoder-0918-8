@@ -1,1 +1,56 @@
-Nothing needs to be added to .gitignore since the only change is adding a Python test file (.py), which is source code and should not be ignored.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+Pods/
+Carthage/
+DerivedData/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.playground/
+xcuserdata/
+```
