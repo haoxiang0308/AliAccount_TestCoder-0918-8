@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_5f2b8e4a.ts` is a TypeScript source file, which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.exs
+*.beam
+*.ez
+ebin/
+_build/
+
+# Dependencies
+deps/
+mix.lock
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy cache
+.mypy_cache/
+.pytest_cache/
+```
