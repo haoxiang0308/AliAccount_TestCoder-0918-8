@@ -1,71 +1,55 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+```fsharp
+# F# specific
+*.fsx~
+*.fs~
+*.fsi~
+*.fsproj.user
+*.fsproj.userosuser
+*.fsproj.usershared
+*.fsproj.bak
+*.fsproj~backup*
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.a
+*.lib
+*.obj
+
+# Build artifacts
+bin/
+obj/
+out/
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
 
-# Logs and temp files
-*.log
-*.tmp
+# Dependencies
+packages/
+.nuget/
+.paket/
+lib/
+
+# Editor/IDE
+.vs/
+.vscode/
+.idea/
 *.swp
 *.swo
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
