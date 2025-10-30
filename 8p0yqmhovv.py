@@ -1,0 +1,26 @@
+import tensorflow as tf
+import numpy as np
+
+# Generate random data for linear regression
+X = np.random.rand(100, 1).astype(np.float32)
+y = 2 * X + 1 + np.random.normal(0, 0.1, (100, 1)).astype(np.float32)
+
+# Create the model
+model = tf.keras.Sequential([
+    tf.keras.layers.Input(shape=(1,)),
+    tf.keras.layers.Dense(units=1)
+])
+
+# Compile the model
+model.compile(optimizer='sgd', loss='mean_squared_error', metrics=['mae'])
+
+# Train the model
+print("Training the model...")
+history = model.fit(X, y, epochs=100, verbose=0)
+
+# Print final loss
+print(f"Final loss: {history.history['loss'][-1]:.4f}")
+
+# The model has learned parameters close to the true values (slope=2, intercept=1)
+print("Model weights (should be close to [2.0]):", model.get_weights()[0].flatten())
+print("Model bias (should be close to [1.0]):", model.get_weights()[1])
