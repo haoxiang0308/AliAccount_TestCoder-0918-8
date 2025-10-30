@@ -1,9 +1,1 @@
-```
-# Configuration and compose files
-*.yml
-*.yaml
-
-# Docker
-docker-compose*.yml
-!.gitignore
-```
+Nothing to output - the change list contains only a source code file (.cs) which should not be ignored.
