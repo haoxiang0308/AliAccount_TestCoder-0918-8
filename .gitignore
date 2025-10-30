@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes. The added file 'c8rnnj9b.dart' is a source code file that should be tracked in version control.
+```
+# PowerShell session files
+*.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
