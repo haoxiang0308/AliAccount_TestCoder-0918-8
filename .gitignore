@@ -1,12 +1,15 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.class
-*.pyc
-__pycache__/
-*.swiftmodule
-*.swiftdoc
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
@@ -31,15 +34,19 @@ venv/
 Thumbs.db
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
 # Build directories
 dist/
 build/
 target/
 .gradle/
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
