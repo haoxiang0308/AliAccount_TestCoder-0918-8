@@ -1,0 +1,23 @@
+name: crystal_example
+version: 0.1.0
+
+dependencies:
+  # Example of adding a dependency
+  # some_dependency:
+  #   github: user/repo
+  #   version: ~> 1.0
+
+development_dependencies:
+  # Example of adding a dev dependency
+  # some_dev_dependency:
+  #   github: user/repo
+  #   version: ~> 1.0
+
+targets:
+  crystal_example:
+    main: src/main.cr
+
+authors:
+  - Your Name <your.email@example.com>
+
+license: MIT

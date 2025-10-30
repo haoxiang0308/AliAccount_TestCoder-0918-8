@@ -1,39 +1,27 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled files
+*.cr
 
-# Configuration files (if generated)
-*.toml
+# Dependencies
+lib/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.o
-*.obj
-*.out
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Build artifacts
+bin/
 ```
