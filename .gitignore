@@ -1,26 +1,4 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-# Dependencies
-*.jar
-*.war
-*.ear
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# Environment
-.env
-.env.local
-.env.*
-# Build directories
-build/
-target/
-dist/
+*.m
 ```
