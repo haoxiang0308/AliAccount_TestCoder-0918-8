@@ -2,7 +2,7 @@
 use strict;
 use warnings;
 
-# Check if a filename was provided
+# Check if a filename is provided
 if (@ARGV != 1) {
     print "Usage: $0 <filename>\n";
     exit 1;
@@ -24,9 +24,9 @@ my %word_count;
 
 # Read the file line by line
 while (my $line = <$fh>) {
-    # Convert to lowercase and extract words (sequences of letters, digits, and hyphens)
+    # Convert to lowercase and extract words (sequences of letters and numbers)
     $line = lc($line);
-    while ($line =~ /(\w+(?:'\w+)?)/g) {
+    while ($line =~ /(\w+)/g) {
         my $word = $1;
         $word_count{$word}++;
     }
@@ -35,21 +35,10 @@ while (my $line = <$fh>) {
 # Close the file handle
 close($fh);
 
-# Print the word frequencies in descending order
+# Print the word frequencies, sorted by count in descending order
 print "Word frequencies in '$filename':\n";
 print "-" x 40 . "\n";
 
-# Sort by frequency (descending) and then alphabetically for ties
-for my $word (sort { $word_count{$b} <=> $word_count{$a} || $a cmp $b } keys %word_count) {
+for my $word (sort { $word_count{$b} <=> $word_count{$a} } keys %word_count) {
     printf "%-20s : %d\n", $word, $word_count{$word};
-}
-
-print "\nTotal unique words: " . scalar(keys %word_count) . "\n";
-print "Total words: " . sum(values %word_count) . "\n";
-
-# Helper function to sum values
-sub sum {
-    my $sum = 0;
-    $sum += $_ for @_;
-    return $sum;
 }
