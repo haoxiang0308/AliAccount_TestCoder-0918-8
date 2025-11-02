@@ -1,16 +1,32 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
-# Executables
-find_max
+# Dependencies
+local/lib/perl5/
+lib/perl5/
+blib/
+pm_to_blib/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.bak
+*.old
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution files
+*.tar.gz
+*.zip
+*.tgz
 ```
