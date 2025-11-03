@@ -1,39 +1,62 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Configuration files (if generated)
-*.toml
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Build artifacts
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
 dist/
 build/
-target/
-*.pyc
-*.o
-*.obj
-*.out
+*.egg
+*.whl
+.Python
+*.py[cod]
+*$py.class
+*$pyc.class
+*$pyo.class
 
-# System files
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
 .DS_Store
 Thumbs.db
 ```
