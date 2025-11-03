@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'c8rnnj9b.dart' is a source code file that should be tracked in version control.
+Nothing should be ignored since only a Haskell source file (.hs) was added, which is a source code file.
