@@ -1,1 +1,10 @@
-Nothing to output - the added file 'list_operations.exs' is a source code file (.exs extension indicates Elixir script) and no build artifacts, dependencies, or temporary files were detected in the changes.
+```
+# Shell script artifacts
+*.sh.swp
+*.sh.swo
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+```
