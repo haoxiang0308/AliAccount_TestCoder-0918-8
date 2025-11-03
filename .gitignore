@@ -1,26 +1,25 @@
 ```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
-*.opt
-*.plg
-*.ilk
-*.idb
-*_i.c
-*_p.c
-*.tlb
-*.tlh
-*.tmp
-*~
-*.tmp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
 *.log
-*.vspscc
-*.vssscc
-.SCC/
-.svn/
- CVS/
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
