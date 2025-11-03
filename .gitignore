@@ -1,5 +1,4 @@
 ```
-# PowerShell and system temp files
-*.ps1
-*.txt
+# Compiled and binary files
+*.ex
 ```
