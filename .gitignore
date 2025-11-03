@@ -1,10 +1,62 @@
 ```
-# Python
+# VBA specific
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbp
+*.dsm
+*.scc
+
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Tests
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Cache directories
+.mypy_cache/
 .pytest_cache/
 ```
