@@ -1,0 +1,4 @@
+Exceção capturada: Esta é uma exceção de exemplo
+Timestamp: 1762186152008
+StackTrace:
+ExceptionAndRandomFile.main(ExceptionAndRandomFile.java:10)
