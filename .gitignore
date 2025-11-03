@@ -1,27 +1,9 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Backup files
+*.pl.bak
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.xdv
-*.run.xml
-*.bcf
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
+*.tmp
+*.swp
 ```
