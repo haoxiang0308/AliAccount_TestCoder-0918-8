@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes, as they are only markdown files (.md) which are source/config files.
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+node_modules/@openzeppelin/contracts/build/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package lock
+package-lock.json
+```
