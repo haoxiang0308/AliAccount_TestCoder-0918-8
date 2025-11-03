@@ -1,5 +1,4 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# Only ignore build artifacts, dependencies, and temp files if present
-# Since only user_schema.graphql was added (a source file), keep .gitignore empty
+# SQL query files (if they contain sensitive data)
+*.sql
 ```
