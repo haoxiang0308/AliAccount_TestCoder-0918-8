@@ -1,0 +1,27 @@
+.user-profile {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.user-profile h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+.profile-info p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.address, .company {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.address h3, .company h3 {
+  margin-top: 0;
+  color: #555;
+}
