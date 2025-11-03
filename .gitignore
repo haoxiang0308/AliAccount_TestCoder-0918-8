@@ -1,3 +1,5 @@
 ```
-*.tmp
+# PowerShell script backups/temps
+*.ps1~
+*~
 ```
