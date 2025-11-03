@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'variable_block.hcl' appears to be a source/config file that should be tracked in version control.
+Nothing to ignore - the added file 'loop_example.asm' is a source code file that should be tracked in version control.
