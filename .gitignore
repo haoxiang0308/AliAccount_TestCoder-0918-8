@@ -1,15 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Dependencies
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+# Docker
+docker-compose-webapp.yml
 ```
