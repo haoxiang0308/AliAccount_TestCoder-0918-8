@@ -1,4 +1,10 @@
 ```
-# CI/CD
-.github/
+# Logs
+*.log
+
+# Perl temporary files
+*.pl~
+*.plx~
+*.pm~
+*.t~
 ```
