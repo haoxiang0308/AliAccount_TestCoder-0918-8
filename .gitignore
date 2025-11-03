@@ -1,4 +1,17 @@
 ```
-# CI/CD
-.github/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+find_max
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Output files
+*.txt
 ```
