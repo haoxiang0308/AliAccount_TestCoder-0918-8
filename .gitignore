@@ -1,1 +1,39 @@
-Nothing to output - the added file 'user-profile.component.ts' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.groovy.class
+*.classfile
+
+# Dependencies
+.gradle/
+build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
