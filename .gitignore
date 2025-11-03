@@ -1,1 +1,6 @@
-(empty)
+```
+# Test files
+*.test.js
+test-*.js
+
+```
