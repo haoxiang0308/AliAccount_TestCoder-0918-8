@@ -1,9 +1,3 @@
 ```
-# VBA files
-*.vba
-
-# Backup and temporary VBA files
-*.bak
-*.tmp
-*.~*
+# Source code and config files only - no build artifacts, dependencies, or temp files to ignore
 ```
