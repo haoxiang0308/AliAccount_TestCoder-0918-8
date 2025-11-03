@@ -1,5 +1,32 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# Only ignore build artifacts, dependencies, and temp files if present
-# Since only user_schema.graphql was added (a source file), keep .gitignore empty
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs.h
+*.hie
+*.dump-hi
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+*.cabal/packages/
+*.cabal/logs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
