@@ -1,56 +1,43 @@
 ```
-# Compiled files
-*.class
+# OCaml specific ignores
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.a
+*.so
+*.dll
+*.dylib
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
+# Dependencies and build artifacts
+_dbuild/
+_build/
+*.install
+*.run
+*.native
+*.byte
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Logs
+*.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-
-# Node.js specific
-node_modules/
-
-# Java specific
-*.class
+# Environment files
+.env
+.env.local
+*.env.*
 ```
