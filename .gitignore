@@ -1,29 +1,7 @@
 ```
-# Dependencies
-node_modules/
+# Dependency packages
+packages-microsoft-prod.deb
 
-# Build artifacts
-dist/
-build/
-*.js
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*.swp
-
-# OS
-.DS_Store
-Thumbs.db
+# Processed data files
+processed_data_*.txt
 ```
