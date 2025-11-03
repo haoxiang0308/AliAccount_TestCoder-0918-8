@@ -1,70 +1,56 @@
-# Configuration and Puppet files
-*.pp
-*.rb
-*.erb
-*.yml
-*.yaml
-*.json
-*.toml
-*.cfg
-*.ini
-*.conf
+```
+# System files
+.DS_Store
+Thumbs.db
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Python
 __pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.cargo/
-go/pkg/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-*.DS_Store
-ehthumbs.db
-
-# Compiled files
 *.pyc
 *.pyo
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
-
-# Coverage and testing
+*.pyd
+.Python
+venv/
+.venv/
+.env
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
-coverage/
-htmlcov/
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
 .pytest_cache/
 .mypy_cache/
+.hypothesis/
 
-# Archives
+# Build artifacts
+dist/
+build/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+*.so
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -87,3 +73,11 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Other common ignores
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+```
