@@ -1,23 +1,29 @@
 ```
-# Compiled Java files
-*.class
+# Julia-specific ignores
+.jl
+*.ji
+*.jl.cov
+*.jl.mem
+.coverage
+jl_*.jl
 
 # Dependencies
-lib/
-libs/
-target/
+.julia/
+*.tar
+*.tar.gz
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
