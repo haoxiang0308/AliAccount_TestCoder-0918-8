@@ -1,1 +1,23 @@
-(lambda_function_*.py)
+```
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
