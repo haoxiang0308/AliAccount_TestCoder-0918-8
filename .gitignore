@@ -1,1 +1,93 @@
-(lambda_function_*.py)
+# Compiled and binary files
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
+*.o
+*.a
+*.dylib
+*.so
+*.framework/
+
+# Dependencies
+Packages/
+.build/
+.swift-version
+
+# Xcode specific
+*.xcodeproj/
+*.xcworkspace/
+*.xcconfig
+DerivedData/
+*.playground/
+xcuserdata/
+*.moved-aside
+*.swiftpm/
+
+# Build artifacts
+build/
+dist/
+target/
+bin/
+lib/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Package managers
+node_modules/
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
