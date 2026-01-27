@@ -1,10 +1,4 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# R-specific
-.Rhistory
-.RData
-.Rproj.user/
+# Compiled and build artifacts
+*.cr
 ```
