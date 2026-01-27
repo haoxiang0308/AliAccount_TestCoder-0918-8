@@ -1,1 +1,4 @@
-productos.md
+```
+# Compiled and build artifacts
+*.fs
+```
