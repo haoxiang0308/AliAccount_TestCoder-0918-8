@@ -1,0 +1,22 @@
+```
+# Thrift generated files
+*.thrift.gy
+*.thrift.go
+*.thrift.java
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.php
+*.thrift.cpp
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.perl
+*.thrift.php
+*.thrift.d
+*.thrift.py
+*.thrift.rs
+*.thrift.scala
+*.thrift.swift
+*.thrift.ts
+gen-*/
+```
