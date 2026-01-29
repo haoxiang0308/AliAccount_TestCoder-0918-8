@@ -1,10 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# R-specific
-.Rhistory
-.RData
-.Rproj.user/
-```
+Nothing should be ignored in this case. The added files are a README markdown file and a VBA source code file (.bas), which are both legitimate source files that should be tracked in version control. There are no build artifacts, dependencies, temporary files, or other items that need to be ignored.
