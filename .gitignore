@@ -1,1 +1,1 @@
-(todo-list.jsx is a source file, so no need to ignore it)
+Nothing needs to be added to .gitignore since only a PHP source file (`form_handler.php`) was added, which is not a build artifact, dependency, or temporary file.
