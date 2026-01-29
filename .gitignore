@@ -1,29 +1,4 @@
 ```
-# Julia-specific ignores
-.jl
-*.ji
-*.jl.cov
-*.jl.mem
-.coverage
-jl_*.jl
-
-# Dependencies
-.julia/
-*.tar
-*.tar.gz
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Build system
+Makefile.*
 ```
