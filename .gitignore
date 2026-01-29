@@ -1,23 +1,14 @@
 ```
-# Compiled Java files
-*.class
-
-# Dependencies
-lib/
-libs/
-target/
-
-# Logs and temp files
+*.aux
 *.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
