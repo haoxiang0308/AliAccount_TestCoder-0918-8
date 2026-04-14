@@ -1,22 +1,30 @@
 ```
-# Thrift generated files
-*.thrift.gy
-*.thrift.go
-*.thrift.java
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.php
-*.thrift.cpp
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.perl
-*.thrift.php
-*.thrift.d
-*.thrift.py
-*.thrift.rs
-*.thrift.scala
-*.thrift.swift
-*.thrift.ts
-gen-*/
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.o
+*.obj
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
