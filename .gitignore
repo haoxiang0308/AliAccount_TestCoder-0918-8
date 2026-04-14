@@ -1,1 +1,12 @@
-Nothing needs to be added to .gitignore since only a Python source file (.py) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# PowerShell script backup/temp files
+*.ps1~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
