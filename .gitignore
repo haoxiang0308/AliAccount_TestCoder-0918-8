@@ -1,10 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# R-specific
-.Rhistory
-.RData
-.Rproj.user/
-```
+Nothing should be ignored based on the provided file changes. The only added file is `get_user_info.ps1`, which is a PowerShell script file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
