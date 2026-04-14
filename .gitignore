@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.cs
-```
+Nothing needs to be added to .gitignore for this change. The added file `get_user_info.ps1` is a PowerShell script file, which is source code and should be tracked in version control. Since there are no build artifacts, dependencies, temporary files, or other ignorable items in the changes, no modifications to .gitignore are needed.
