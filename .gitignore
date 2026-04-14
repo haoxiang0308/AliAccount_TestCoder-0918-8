@@ -1,46 +1,6 @@
-```scala
-# Compiled files
-*.class
-*.jar
-*.war
-*.ear
-*.scala~
-
-# Build artifacts
-target/
-project/target/
-
-# Dependencies
-lib_managed/
-project/project/
-*.lock
-
-# IDE files
-.idea/
-.vscode/
-*.iml
-*.ipr
-*.iws
-
-# Temp files
-*.tmp
-*.temp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Cache
-.cache/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-*.coverage
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.asm
 ```
